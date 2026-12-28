@@ -1,0 +1,277 @@
+language_code,level_code,topic_name,word,phonetic,meaning_vi,part_of_speech
+en,A1,Cảm xúc & Tính cách,sad,/sæd/,buồn bã,adjective
+en,A1,Cảm xúc & Tính cách,angry,/ˈæŋɡri/,tức giận,adjective
+en,A1,Cảm xúc & Tính cách,afraid,/əˈfreɪd/,sợ hãi,adjective
+en,A1,Cảm xúc & Tính cách,kind,/kaɪnd/,tốt bụng,adjective
+en,A1,Cảm xúc & Tính cách,nice,/naɪs/,tử tế và dễ thương,adjective
+en,A1,Cảm xúc & Tính cách,funny,/ˈfʌni/,hài hước,adjective
+en,A1,Cảm xúc & Tính cách,shy,/ʃaɪ/,nhút nhát,adjective
+en,A1,Cảm xúc & Tính cách,quiet,/ˈkwaɪət/,ít nói và yên lặng,adjective
+en,A1,Cảm xúc & Tính cách,smart,/smɑːt/,thông minh,adjective
+en,A1,Cảm xúc & Tính cách,lazy,/ˈleɪzi/,lười biếng,adjective
+en,A1,Cảm xúc & Tính cách,brave,/breɪv/,dũng cảm,adjective
+en,A1,Cảm xúc & Tính cách,bored,/bɔːd/,buồn chán,adjective
+en,A1,Thể thao & Vận động,football,/ˈfʊtbɔːl/,bóng đá,noun
+en,A1,Thể thao & Vận động,basketball,/ˈbɑːskɪtbɔːl/,bóng rổ,noun
+en,A1,Thể thao & Vận động,tennis,/ˈtenɪs/,quần vợt,noun
+en,A1,Thể thao & Vận động,swim,/swɪm/,bơi lội,verb
+en,A1,Thể thao & Vận động,run,/rʌn/,chạy,verb
+en,A1,Thể thao & Vận động,jump,/dʒʌmp/,nhảy lên,verb
+en,A1,Thể thao & Vận động,ball,/bɔːl/,quả bóng,noun
+en,A1,Thể thao & Vận động,game,/ɡeɪm/,trò chơi,noun
+en,A1,Thể thao & Vận động,win,/wɪn/,chiến thắng,verb
+en,A1,Thể thao & Vận động,lose,/luːz/,thua cuộc,verb
+en,A1,Thể thao & Vận động,player,/ˈpleɪə(r)/,cầu thủ hoặc người chơi,noun
+en,A1,Thể thao & Vận động,goal,/ɡəʊl/,bàn thắng,noun
+en,A1,Nghệ thuật & Giải trí,song,/sɒŋ/,bài hát,noun
+en,A1,Nghệ thuật & Giải trí,sing,/sɪŋ/,ca hát,verb
+en,A1,Nghệ thuật & Giải trí,dance,/dɑːns/,nhảy múa,verb
+en,A1,Nghệ thuật & Giải trí,draw,/drɔː/,vẽ tranh,verb
+en,A1,Nghệ thuật & Giải trí,paint,/peɪnt/,tô màu hoặc sơn,verb
+en,A1,Nghệ thuật & Giải trí,picture,/ˈpɪktʃə(r)/,bức tranh,noun
+en,A1,Nghệ thuật & Giải trí,story,/ˈstɔːri/,câu chuyện,noun
+en,A1,Nghệ thuật & Giải trí,film,/fɪlm/,bộ phim,noun
+en,A1,Nghệ thuật & Giải trí,actor,/ˈæktə(r)/,diễn viên nam,noun
+en,A1,Nghệ thuật & Giải trí,guitar,/ɡɪˈtɑː(r)/,đàn ghi-ta,noun
+en,A1,Nghệ thuật & Giải trí,piano,/piˈænəʊ/,đàn dương cầm,noun
+en,A1,Nghệ thuật & Giải trí,art,/ɑːt/,nghệ thuật,noun
+en,A1,Nhà cửa & Mua sắm,sofa,/ˈsəʊfə/,ghế sô-pha,noun
+en,A1,Nhà cửa & Mua sắm,lamp,/læmp/,đèn bàn,noun
+en,A1,Nhà cửa & Mua sắm,mirror,/ˈmɪrə(r)/,chiếc gương,noun
+en,A1,Nhà cửa & Mua sắm,floor,/flɔː(r)/,sàn nhà,noun
+en,A1,Nhà cửa & Mua sắm,wall,/wɔːl/,bức tường,noun
+en,A1,Nhà cửa & Mua sắm,roof,/ruːf/,mái nhà,noun
+en,A1,Nhà cửa & Mua sắm,coat,/kəʊt/,áo khoác ngoài,noun
+en,A1,Nhà cửa & Mua sắm,dress,/dres/,chiếc váy liền,noun
+en,A1,Nhà cửa & Mua sắm,pants,/pænts/,quần dài,noun
+en,A1,Nhà cửa & Mua sắm,socks,/sɒks/,đôi tất,noun
+en,A1,Nhà cửa & Mua sắm,store,/stɔː(r)/,cửa hàng,noun
+en,A1,Nhà cửa & Mua sắm,size,/saɪz/,kích cỡ,noun
+en,A2,Cảm xúc & Tính cách,excited,/ɪkˈsaɪtɪd/,hào hứng,adjective
+en,A2,Cảm xúc & Tính cách,nervous,/ˈnɜːvəs/,lo lắng bồn chồn,adjective
+en,A2,Cảm xúc & Tính cách,worried,/ˈwʌrid/,lo âu,adjective
+en,A2,Cảm xúc & Tính cách,surprised,/səˈpraɪzd/,ngạc nhiên,adjective
+en,A2,Cảm xúc & Tính cách,proud,/praʊd/,tự hào,adjective
+en,A2,Cảm xúc & Tính cách,lonely,/ˈləʊnli/,cô đơn,adjective
+en,A2,Cảm xúc & Tính cách,honest,/ˈɒnɪst/,trung thực,adjective
+en,A2,Cảm xúc & Tính cách,patient,/ˈpeɪʃnt/,kiên nhẫn,adjective
+en,A2,Cảm xúc & Tính cách,friendly,/ˈfrendli/,thân thiện,adjective
+en,A2,Cảm xúc & Tính cách,cheerful,/ˈtʃɪəfl/,vui tươi,adjective
+en,A2,Cảm xúc & Tính cách,careful,/ˈkeəfl/,cẩn thận,adjective
+en,A2,Cảm xúc & Tính cách,creative,/kriˈeɪtɪv/,sáng tạo,adjective
+en,A2,Thể thao & Vận động,badminton,/ˈbædmɪntən/,cầu lông,noun
+en,A2,Thể thao & Vận động,volleyball,/ˈvɒlibɔːl/,bóng chuyền,noun
+en,A2,Thể thao & Vận động,cycling,/ˈsaɪklɪŋ/,đạp xe thể thao,noun
+en,A2,Thể thao & Vận động,jogging,/ˈdʒɒɡɪŋ/,chạy bộ nhẹ,noun
+en,A2,Thể thao & Vận động,coach,/kəʊtʃ/,huấn luyện viên,noun
+en,A2,Thể thao & Vận động,stadium,/ˈsteɪdiəm/,sân vận động,noun
+en,A2,Thể thao & Vận động,medal,/ˈmedl/,huy chương,noun
+en,A2,Thể thao & Vận động,score,/skɔː(r)/,tỷ số hoặc ghi điểm,noun
+en,A2,Thể thao & Vận động,match,/mætʃ/,trận đấu,noun
+en,A2,Thể thao & Vận động,gym,/dʒɪm/,phòng tập thể hình,noun
+en,A2,Thể thao & Vận động,practice,/ˈpræktɪs/,luyện tập,verb
+en,A2,Thể thao & Vận động,champion,/ˈtʃæmpiən/,nhà vô địch,noun
+en,A2,Nghệ thuật & Giải trí,theater,/ˈθɪətə(r)/,nhà hát hoặc rạp chiếu,noun
+en,A2,Nghệ thuật & Giải trí,stage,/steɪdʒ/,sân khấu,noun
+en,A2,Nghệ thuật & Giải trí,audience,/ˈɔːdiəns/,khán giả,noun
+en,A2,Nghệ thuật & Giải trí,singer,/ˈsɪŋə(r)/,ca sĩ,noun
+en,A2,Nghệ thuật & Giải trí,artist,/ˈɑːtɪst/,họa sĩ hoặc nghệ sĩ,noun
+en,A2,Nghệ thuật & Giải trí,novel,/ˈnɒvl/,tiểu thuyết,noun
+en,A2,Nghệ thuật & Giải trí,poem,/ˈpəʊɪm/,bài thơ,noun
+en,A2,Nghệ thuật & Giải trí,cartoon,/kɑːˈtuːn/,phim hoạt hình,noun
+en,A2,Nghệ thuật & Giải trí,comedy,/ˈkɒmədi/,phim hài,noun
+en,A2,Nghệ thuật & Giải trí,gallery,/ˈɡæləri/,phòng trưng bày tranh,noun
+en,A2,Nghệ thuật & Giải trí,festival,/ˈfestɪvl/,lễ hội,noun
+en,A2,Nghệ thuật & Giải trí,magazine,/ˌmæɡəˈziːn/,tạp chí,noun
+en,A2,Nhà cửa & Mua sắm,apartment,/əˈpɑːtmənt/,căn hộ chung cư,noun
+en,A2,Nhà cửa & Mua sắm,balcony,/ˈbælkəni/,ban công,noun
+en,A2,Nhà cửa & Mua sắm,furniture,/ˈfɜːnɪtʃə(r)/,đồ nội thất,noun
+en,A2,Nhà cửa & Mua sắm,fridge,/frɪdʒ/,tủ lạnh,noun
+en,A2,Nhà cửa & Mua sắm,curtain,/ˈkɜːtn/,rèm cửa,noun
+en,A2,Nhà cửa & Mua sắm,blanket,/ˈblæŋkɪt/,chiếc chăn,noun
+en,A2,Nhà cửa & Mua sắm,pillow,/ˈpɪləʊ/,chiếc gối,noun
+en,A2,Nhà cửa & Mua sắm,sweater,/ˈswetə(r)/,áo len,noun
+en,A2,Nhà cửa & Mua sắm,jacket,/ˈdʒækɪt/,áo khoác ngắn,noun
+en,A2,Nhà cửa & Mua sắm,sneakers,/ˈsniːkəz/,giày thể thao,noun
+en,A2,Nhà cửa & Mua sắm,cashier,/kæˈʃɪə(r)/,nhân viên thu ngân,noun
+en,A2,Nhà cửa & Mua sắm,refund,/ˈriːfʌnd/,hoàn tiền,noun
+en,B1,Cảm xúc & Tính cách,anxious,/ˈæŋkʃəs/,lo lắng bất an,adjective
+en,B1,Cảm xúc & Tính cách,jealous,/ˈdʒeləs/,ghen tị,adjective
+en,B1,Cảm xúc & Tính cách,grateful,/ˈɡreɪtfl/,biết ơn,adjective
+en,B1,Cảm xúc & Tính cách,embarrassed,/ɪmˈbærəst/,xấu hổ ngại ngùng,adjective
+en,B1,Cảm xúc & Tính cách,disappointed,/ˌdɪsəˈpɔɪntɪd/,thất vọng,adjective
+en,B1,Cảm xúc & Tính cách,curious,/ˈkjʊəriəs/,tò mò hiếu kỳ,adjective
+en,B1,Cảm xúc & Tính cách,generous,/ˈdʒenərəs/,hào phóng,adjective
+en,B1,Cảm xúc & Tính cách,stubborn,/ˈstʌbən/,bướng bỉnh,adjective
+en,B1,Cảm xúc & Tính cách,reliable,/rɪˈlaɪəbl/,đáng tin cậy,adjective
+en,B1,Cảm xúc & Tính cách,independent,/ˌɪndɪˈpendənt/,độc lập tự chủ,adjective
+en,B1,Cảm xúc & Tính cách,sensitive,/ˈsensətɪv/,nhạy cảm,adjective
+en,B1,Cảm xúc & Tính cách,optimistic,/ˌɒptɪˈmɪstɪk/,lạc quan,adjective
+en,B1,Thể thao & Vận động,tournament,/ˈtʊənəmənt/,giải đấu,noun
+en,B1,Thể thao & Vận động,referee,/ˌrefəˈriː/,trọng tài,noun
+en,B1,Thể thao & Vận động,athlete,/ˈæθliːt/,vận động viên,noun
+en,B1,Thể thao & Vận động,opponent,/əˈpəʊnənt/,đối thủ,noun
+en,B1,Thể thao & Vận động,trophy,/ˈtrəʊfi/,chiếc cúp vô địch,noun
+en,B1,Thể thao & Vận động,stamina,/ˈstæmɪnə/,sức bền thể lực,noun
+en,B1,Thể thao & Vận động,marathon,/ˈmærəθən/,cuộc chạy ma-ra-tông,noun
+en,B1,Thể thao & Vận động,yoga,/ˈjəʊɡə/,bộ môn yoga,noun
+en,B1,Thể thao & Vận động,stretch,/stretʃ/,giãn cơ,verb
+en,B1,Thể thao & Vận động,compete,/kəmˈpiːt/,thi đấu cạnh tranh,verb
+en,B1,Thể thao & Vận động,defeat,/dɪˈfiːt/,đánh bại,verb
+en,B1,Thể thao & Vận động,workout,/ˈwɜːkaʊt/,buổi tập luyện,noun
+en,B1,Nghệ thuật & Giải trí,exhibition,/ˌeksɪˈbɪʃn/,buổi triển lãm,noun
+en,B1,Nghệ thuật & Giải trí,sculpture,/ˈskʌlptʃə(r)/,tác phẩm điêu khắc,noun
+en,B1,Nghệ thuật & Giải trí,orchestra,/ˈɔːkɪstrə/,dàn nhạc giao hưởng,noun
+en,B1,Nghệ thuật & Giải trí,director,/dəˈrektə(r)/,đạo diễn,noun
+en,B1,Nghệ thuật & Giải trí,script,/skrɪpt/,kịch bản,noun
+en,B1,Nghệ thuật & Giải trí,documentary,/ˌdɒkjuˈmentri/,phim tài liệu,noun
+en,B1,Nghệ thuật & Giải trí,photography,/fəˈtɒɡrəfi/,nhiếp ảnh,noun
+en,B1,Nghệ thuật & Giải trí,melody,/ˈmelədi/,giai điệu,noun
+en,B1,Nghệ thuật & Giải trí,lyrics,/ˈlɪrɪks/,lời bài hát,noun
+en,B1,Nghệ thuật & Giải trí,perform,/pəˈfɔːm/,biểu diễn,verb
+en,B1,Nghệ thuật & Giải trí,entertain,/ˌentəˈteɪn/,giải trí làm vui lòng,verb
+en,B1,Nghệ thuật & Giải trí,masterpiece,/ˈmɑːstəpiːs/,kiệt tác,noun
+en,B1,Nhà cửa & Mua sắm,appliance,/əˈplaɪəns/,thiết bị gia dụng,noun
+en,B1,Nhà cửa & Mua sắm,renovate,/ˈrenəveɪt/,cải tạo sửa sang nhà,verb
+en,B1,Nhà cửa & Mua sắm,mortgage,/ˈmɔːɡɪdʒ/,khoản vay mua nhà,noun
+en,B1,Nhà cửa & Mua sắm,tenant,/ˈtenənt/,người thuê nhà,noun
+en,B1,Nhà cửa & Mua sắm,landlord,/ˈlændlɔːd/,chủ nhà cho thuê,noun
+en,B1,Nhà cửa & Mua sắm,warranty,/ˈwɒrənti/,chế độ bảo hành,noun
+en,B1,Nhà cửa & Mua sắm,bargain,/ˈbɑːɡən/,món hời hoặc mặc cả,noun
+en,B1,Nhà cửa & Mua sắm,checkout,/ˈtʃekaʊt/,quầy thanh toán,noun
+en,B1,Nhà cửa & Mua sắm,delivery,/dɪˈlɪvəri/,dịch vụ giao hàng,noun
+en,B1,Nhà cửa & Mua sắm,fabric,/ˈfæbrɪk/,chất liệu vải,noun
+en,B1,Nhà cửa & Mua sắm,accessory,/əkˈsesəri/,phụ kiện thời trang,noun
+en,B1,Nhà cửa & Mua sắm,spacious,/ˈspeɪʃəs/,rộng rãi thoáng đãng,adjective
+en,B2,Cảm xúc & Tính cách,empathy,/ˈempəθi/,sự đồng cảm,noun
+en,B2,Cảm xúc & Tính cách,compassion,/kəmˈpæʃn/,lòng trắc ẩn,noun
+en,B2,Cảm xúc & Tính cách,frustrated,/frʌˈstreɪtɪd/,bực bội nản lòng,adjective
+en,B2,Cảm xúc & Tính cách,overwhelmed,/ˌəʊvəˈwelmd/,choáng ngợp quá tải,adjective
+en,B2,Cảm xúc & Tính cách,pessimistic,/ˌpesɪˈmɪstɪk/,bi quan,adjective
+en,B2,Cảm xúc & Tính cách,humble,/ˈhʌmbl/,khiêm tốn,adjective
+en,B2,Cảm xúc & Tính cách,arrogant,/ˈærəɡənt/,kiêu ngạo,adjective
+en,B2,Cảm xúc & Tính cách,sincere,/sɪnˈsɪə(r)/,chân thành,adjective
+en,B2,Cảm xúc & Tính cách,enthusiastic,/ɪnˌθjuːziˈæstɪk/,nhiệt huyết hăng say,adjective
+en,B2,Cảm xúc & Tính cách,determined,/dɪˈtɜːmɪnd/,quyết tâm cao độ,adjective
+en,B2,Cảm xúc & Tính cách,cautious,/ˈkɔːʃəs/,thận trọng,adjective
+en,B2,Cảm xúc & Tính cách,charismatic,/ˌkærɪzˈmætɪk/,có sức hút lôi cuốn,adjective
+en,B2,Thể thao & Vận động,endurance,/ɪnˈdjʊərəns/,sức chịu đựng dẻo dai,noun
+en,B2,Thể thao & Vận động,agility,/əˈdʒɪləti/,sự nhanh nhẹn linh hoạt,noun
+en,B2,Thể thao & Vận động,sportsmanship,/ˈspɔːtsmənʃɪp/,tinh thần thể thao cao thượng,noun
+en,B2,Thể thao & Vận động,qualify,/ˈkwɒlɪfaɪ/,đủ điều kiện vào vòng trong,verb
+en,B2,Thể thao & Vận động,substitute,/ˈsʌbstɪtjuːt/,cầu thủ dự bị thay người,noun
+en,B2,Thể thao & Vận động,spectator,/spekˈteɪtə(r)/,khán giả xem thể thao,noun
+en,B2,Thể thao & Vận động,tactics,/ˈtæktɪks/,chiến thuật thi đấu,noun
+en,B2,Thể thao & Vận động,intensity,/ɪnˈtensəti/,cường độ tập luyện,noun
+en,B2,Thể thao & Vận động,recreation,/ˌrekriˈeɪʃn/,hoạt động giải trí vận động,noun
+en,B2,Thể thao & Vận động,athletics,/æθˈletɪks/,môn điền kinh,noun
+en,B2,Nghệ thuật & Giải trí,cinematography,/ˌsɪnəməˈtɒɡrəfi/,nghệ thuật quay phim,noun
+en,B2,Nghệ thuật & Giải trí,choreography,/ˌkɒriˈɒɡrəfi/,biên đạo múa,noun
+en,B2,Nghệ thuật & Giải trí,abstract,/ˈæbstrækt/,trừu tượng,adjective
+en,B2,Nghệ thuật & Giải trí,contemporary,/kənˈtemprəri/,đương đại,adjective
+en,B2,Nghệ thuật & Giải trí,critic,/ˈkrɪtɪk/,nhà phê bình nghệ thuật,noun
+en,B2,Nghệ thuật & Giải trí,rehearsal,/rɪˈhɜːsl/,buổi tổng duyệt tập dượt,noun
+en,B2,Nghệ thuật & Giải trí,genre,/ˈʒɒnrə/,thể loại nghệ thuật,noun
+en,B2,Nghệ thuật & Giải trí,plot,/plɒt/,cốt truyện,noun
+en,B2,Nghệ thuật & Giải trí,protagonist,/prəˈtæɡənɪst/,nhân vật chính,noun
+en,B2,Nghệ thuật & Giải trí,soundtrack,/ˈsaʊndtræk/,nhạc phim,noun
+en,B2,Nhà cửa & Mua sắm,architecture,/ˈɑːkɪtektʃə(r)/,kiến trúc xây dựng,noun
+en,B2,Nhà cửa & Mua sắm,interior,/ɪnˈtɪəriə(r)/,nội thất bên trong,noun
+en,B2,Nhà cửa & Mua sắm,minimalist,/ˈmɪnɪməlɪst/,phong cách tối giản,adjective
+en,B2,Nhà cửa & Mua sắm,retail,/ˈriːteɪl/,bán lẻ,noun
+en,B2,Nhà cửa & Mua sắm,wholesale,/ˈhəʊlseɪl/,bán buôn bán sỉ,noun
+en,B2,Nhà cửa & Mua sắm,inventory,/ˈɪnvəntri/,hàng tồn kho,noun
+en,B2,Nhà cửa & Mua sắm,authentic,/ɔːˈθentɪk/,chính hãng đích thực,adjective
+en,B2,Nhà cửa & Mua sắm,counterfeit,/ˈkaʊntəfɪt/,hàng giả hàng nhái,adjective
+en,B2,Nhà cửa & Mua sắm,luxury,/ˈlʌkʃəri/,xa xỉ cao cấp,noun
+en,B2,Nhà cửa & Mua sắm,durable,/ˈdjʊərəbl/,bền bỉ lâu hỏng,adjective
+en,C1,Cảm xúc & Tính cách,altruistic,/ˌæltruˈɪstɪk/,vị tha không ích kỷ,adjective
+en,C1,Cảm xúc & Tính cách,apathetic,/ˌæpəˈθetɪk/,thờ ơ lãnh đạm,adjective
+en,C1,Cảm xúc & Tính cách,benevolent,/bəˈnevələnt/,nhân từ đức độ,adjective
+en,C1,Cảm xúc & Tính cách,cynical,/ˈsɪnɪkl/,hoài nghi châm biếm,adjective
+en,C1,Cảm xúc & Tính cách,euphoria,/juːˈfɔːriə/,cảm giác hưng phấn tột độ,noun
+en,C1,Cảm xúc & Tính cách,indifferent,/ɪnˈdɪfrənt/,thờ ơ không quan tâm,adjective
+en,C1,Cảm xúc & Tính cách,melancholic,/ˌmelənˈkɒlɪk/,u sầu trầm lắng,adjective
+en,C1,Cảm xúc & Tính cách,meticulous,/məˈtɪkjələs/,tỉ mỉ chu đáo,adjective
+en,C1,Cảm xúc & Tính cách,resentment,/rɪˈzentmənt/,sự oán giận phẫn uất,noun
+en,C1,Cảm xúc & Tính cách,tranquility,/træŋˈkwɪləti/,sự thanh thản yên bình,noun
+en,C1,Nghệ thuật & Giải trí,avant-garde,/ˌævɒ̃ˈɡɑːd/,nghệ thuật tiên phong phá cách,adjective
+en,C1,Nghệ thuật & Giải trí,caricature,/ˈkærɪkətʃʊə(r)/,tranh biếm họa,noun
+en,C1,Nghệ thuật & Giải trí,connoisseur,/ˌkɒnəˈsɜː(r)/,người sành sỏi thưởng thức,noun
+en,C1,Nghệ thuật & Giải trí,curation,/kjʊəˈreɪʃn/,công tác giám tuyển nghệ thuật,noun
+en,C1,Nghệ thuật & Giải trí,evocative,/ɪˈvɒkətɪv/,gợi cảm xúc sâu lắng,adjective
+en,C1,Nghệ thuật & Giải trí,improvisation,/ˌɪmprəvaɪˈzeɪʃn/,sự ứng biến ngẫu hứng,noun
+en,C1,Nghệ thuật & Giải trí,monologue,/ˈmɒnəlɒɡ/,đoạn độc thoại,noun
+en,C1,Nghệ thuật & Giải trí,satire,/ˈsætaɪə(r)/,tác phẩm châm biếm trào phúng,noun
+en,C1,Nghệ thuật & Giải trí,symbolism,/ˈsɪmbəlɪzəm/,chủ nghĩa tượng trưng,noun
+en,C1,Nghệ thuật & Giải trí,virtuoso,/ˌvɜːtʃuˈəʊsəʊ/,bậc thầy biểu diễn nghệ thuật,noun
+en,C1,Thể thao & Vận động,adrenaline,/əˈdrenəlɪn/,hoóc-môn hưng phấn adrenaline,noun
+en,C1,Thể thao & Vận động,calisthenics,/ˌkælɪsˈθenɪks/,thể dục trọng lượng cơ thể,noun
+en,C1,Thể thao & Vận động,decathlon,/dɪˈkæθlən/,mười môn phối hợp điền kinh,noun
+en,C1,Thể thao & Vận động,dexterity,/dekˈsterəti/,sự khéo léo linh hoạt,noun
+en,C1,Thể thao & Vận động,exertion,/ɪɡˈzɜːʃn/,sự gắng sức vận động mạnh,noun
+en,C1,Thể thao & Vận động,kinetic,/kɪˈnetɪk/,thuộc động lực chuyển động,adjective
+en,C1,Thể thao & Vận động,maneuver,/məˈnuːvə(r)/,động tác di chuyển khéo léo,noun
+en,C1,Thể thao & Vận động,momentum,/məˈmentəm/,đà tiến triển,noun
+en,C1,Thể thao & Vận động,prowess,/ˈpraʊəs/,tài năng xuất chúng,noun
+en,C1,Thể thao & Vận động,vigor,/ˈvɪɡə(r)/,sinh lực tràn trề,noun
+en,C1,Nhà cửa & Mua sắm,artisan,/ˌɑːtɪˈzæn/,nghệ nhân thủ công,noun
+en,C1,Nhà cửa & Mua sắm,bespoke,/bɪˈspəʊk/,đặt may riêng theo yêu cầu,adjective
+en,C1,Nhà cửa & Mua sắm,boutique,/buːˈtiːk/,cửa hàng thời trang nhỏ cao cấp,noun
+en,C1,Nhà cửa & Mua sắm,consumerism,/kənˈsjuːmərɪzəm/,chủ nghĩa tiêu dùng,noun
+en,C1,Nhà cửa & Mua sắm,craftsmanship,/ˈkrɑːftsmənʃɪp/,tay nghề thủ công tinh xảo,noun
+en,C1,Nhà cửa & Mua sắm,ergonomic,/ˌɜːɡəˈnɒmɪk/,công thái học thoải mái,adjective
+en,C1,Nhà cửa & Mua sắm,facade,/fəˈsɑːd/,mặt tiền tòa nhà,noun
+en,C1,Nhà cửa & Mua sắm,merchandise,/ˈmɜːtʃəndaɪs/,hàng hóa buôn bán,noun
+en,C1,Nhà cửa & Mua sắm,opulent,/ˈɒpjələnt/,xa hoa lộng lẫy,adjective
+en,C1,Nhà cửa & Mua sắm,refurbish,/ˌriːˈfɜːbɪʃ/,tân trang làm mới,verb
+en,C2,Cảm xúc & Tính cách,amiable,/ˈeɪmiəbl/,hòa nhã dễ mến,adjective
+en,C2,Cảm xúc & Tính cách,belligerent,/bəˈlɪdʒərənt/,hiếu chiến hung hăng,adjective
+en,C2,Cảm xúc & Tính cách,capricious,/kəˈprɪʃəs/,thất thường hay thay đổi,adjective
+en,C2,Cảm xúc & Tính cách,chivalrous,/ˈʃɪvlrəs/,hào hiệp ga-lăng,adjective
+en,C2,Cảm xúc & Tính cách,complaisant,/kəmˈpleɪznt/,dễ dãi hay chiều lòng người,adjective
+en,C2,Cảm xúc & Tính cách,diffident,/ˈdɪfɪdənt/,rụt rè thiếu tự tin,adjective
+en,C2,Cảm xúc & Tính cách,ebullient,/ɪˈbʌliənt/,sôi nổi tràn đầy nhiệt huyết,adjective
+en,C2,Cảm xúc & Tính cách,fastidious,/fæˈstɪdiəs/,kỹ tính cầu toàn,adjective
+en,C2,Cảm xúc & Tính cách,imperturbable,/ˌɪmpəˈtɜːbəbl/,điềm tĩnh không gì lay chuyển,adjective
+en,C2,Cảm xúc & Tính cách,intrepid,/ɪnˈtrepɪd/,gan dạ bất khuất,adjective
+en,C2,Cảm xúc & Tính cách,jovial,/ˈdʒəʊviəl/,vui vẻ hoạt bát,adjective
+en,C2,Cảm xúc & Tính cách,lugubrious,/luːˈɡuːbriəs/,ảm đạm sầu não,adjective
+en,C2,Cảm xúc & Tính cách,obstinate,/ˈɒbstɪnət/,cố chấp ngoan cố,adjective
+en,C2,Cảm xúc & Tính cách,phlegmatic,/fleɡˈmætɪk/,bình thản ít xúc động,adjective
+en,C2,Cảm xúc & Tính cách,sanguine,/ˈsæŋɡwɪn/,lạc quan yêu đời,adjective
+en,C2,Nghệ thuật & Giải trí,allegory,/ˈæləɡəri/,truyện ngụ ngôn ẩn dụ,noun
+en,C2,Nghệ thuật & Giải trí,catharsis,/kəˈθɑːsɪs/,sự thanh lọc giải tỏa cảm xúc,noun
+en,C2,Nghệ thuật & Giải trí,chiaroscuro,/kiˌɑːrəˈskʊərəʊ/,kỹ thuật tương phản sáng tối,noun
+en,C2,Nghệ thuật & Giải trí,dissonance,/ˈdɪsənəns/,sự nghịch tai bất hòa âm,noun
+en,C2,Nghệ thuật & Giải trí,eclectic,/ɪˈklektɪk/,chiết trung đa phong cách,adjective
+en,C2,Nghệ thuật & Giải trí,iconoclast,/aɪˈkɒnəklæst/,người phá vỡ truyền thống cũ,noun
+en,C2,Nghệ thuật & Giải trí,kitsch,/kɪtʃ/,nghệ thuật bình dân sến sẩm,noun
+en,C2,Nghệ thuật & Giải trí,leitmotif,/ˈlaɪtməʊtiːf/,mô-típ chủ đạo lặp lại,noun
+en,C2,Nghệ thuật & Giải trí,magnum opus,/ˌmæɡnəm ˈəʊpəs/,tác phẩm vĩ đại nhất đời,noun
+en,C2,Nghệ thuật & Giải trí,mimesis,/mɪˈmiːsɪs/,sự mô phỏng hiện thực,noun
+en,C2,Nghệ thuật & Giải trí,oeuvre,/ˈɜːvrə/,toàn bộ sự nghiệp sáng tác,noun
+en,C2,Nghệ thuật & Giải trí,panegyric,/ˌpænɪˈdʒɪrɪk/,bài văn ca ngợi tán dương,noun
+en,C2,Nghệ thuật & Giải trí,pastiche,/pæˈstiːʃ/,tác phẩm phỏng theo nhiều phong cách,noun
+en,C2,Nghệ thuật & Giải trí,surrealism,/səˈrɪəlɪzəm/,chủ nghĩa siêu thực,noun
+en,C2,Nghệ thuật & Giải trí,tableau,/ˈtæbləʊ/,bức tranh sống động trên sân khấu,noun
+en,C2,Nhà cửa & Mua sắm,baroque,/bəˈrɒk/,kiến trúc hoa mỹ cầu kỳ,adjective
+en,C2,Nhà cửa & Mua sắm,edifice,/ˈedɪfɪs/,tòa nhà đồ sộ uy nghi,noun
+en,C2,Nhà cửa & Mua sắm,emporium,/emˈpɔːriəm/,trung tâm thương mại lớn,noun
+en,C2,Nhà cửa & Mua sắm,frugality,/fruːˈɡæləti/,đức tính tiết kiệm giản dị,noun
+en,C2,Nhà cửa & Mua sắm,garish,/ˈɡeərɪʃ/,lòe loẹt sặc sỡ quá mức,adjective
+en,C2,Nhà cửa & Mua sắm,haberdashery,/ˈhæbədæʃəri/,cửa hàng phụ kiện may mặc,noun
+en,C2,Nhà cửa & Mua sắm,modish,/ˈməʊdɪʃ/,hợp thời trang sành điệu,adjective
+en,C2,Nhà cửa & Mua sắm,ornate,/ɔːˈneɪt/,trang trí công phu lộng lẫy,adjective
+en,C2,Nhà cửa & Mua sắm,palatial,/pəˈleɪʃl/,nguy nga như cung điện,adjective
+en,C2,Nhà cửa & Mua sắm,sartorial,/sɑːˈtɔːriəl/,thuộc về may mặc ăn vận,adjective
+en,C2,Thể thao & Vận động,acrobatics,/ˌækrəˈbætɪks/,nghệ thuật nhào lộn,noun
+en,C2,Thể thao & Vận động,alacrity,/əˈlækrəti/,sự linh hoạt nhanh nhạy,noun
+en,C2,Thể thao & Vận động,indefatigable,/ˌɪndɪˈfætɪɡəbl/,không biết mệt mỏi,adjective
+en,C2,Thể thao & Vận động,lithe,/laɪð/,mềm dẻo uyển chuyển,adjective
+en,C2,Thể thao & Vận động,nimble,/ˈnɪmbl/,nhanh nhẹn thoăn thoắt,adjective
+en,C2,Thể thao & Vận động,pugilism,/ˈpjuːdʒɪlɪzəm/,môn quyền anh đấm bốc,noun
+en,C2,Thể thao & Vận động,resilience,/rɪˈzɪliəns/,sự bền bỉ phục hồi nhanh,noun
+en,C2,Thể thao & Vận động,supple,/ˈsʌpl/,dẻo dai linh hoạt,adjective
+en,C2,Thể thao & Vận động,unyielding,/ʌnˈjiːldɪŋ/,kiên cường không khuất phục,adjective
+en,C2,Thể thao & Vận động,valiant,/ˈvæliənt/,quả cảm anh dũng,adjective

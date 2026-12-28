@@ -1,0 +1,255 @@
+language_code,level_code,topic_name,word,phonetic,meaning_vi,part_of_speech
+zh,HSK1,Cảm xúc & Tính cách,难过,nánguò,buồn bã,adjective
+zh,HSK1,Cảm xúc & Tính cách,生气,shēngqì,tức giận,verb
+zh,HSK1,Cảm xúc & Tính cách,怕,pà,sợ hãi,verb
+zh,HSK1,Cảm xúc & Tính cách,好,hǎo,tốt đẹp,adjective
+zh,HSK1,Cảm xúc & Tính cách,可爱,kě'ài,đáng yêu,adjective
+zh,HSK1,Cảm xúc & Tính cách,聪明,cōngming,thông minh,adjective
+zh,HSK1,Cảm xúc & Tính cách,安静,ānjìng,yên tĩnh ít nói,adjective
+zh,HSK1,Cảm xúc & Tính cách,热情,rèqíng,nhiệt tình nồng hậu,adjective
+zh,HSK1,Cảm xúc & Tính cách,开心,kāixīn,vui vẻ phấn khởi,adjective
+zh,HSK1,Cảm xúc & Tính cách,伤心,shāngxīn,đau lòng buồn rầu,adjective
+zh,HSK1,Thể thao & Vận động,足球,zúqiú,bóng đá,noun
+zh,HSK1,Thể thao & Vận động,篮球,lánqiú,bóng rổ,noun
+zh,HSK1,Thể thao & Vận động,球,qiú,quả bóng,noun
+zh,HSK1,Thể thao & Vận động,跑,pǎo,chạy,verb
+zh,HSK1,Thể thao & Vận động,跳,tiào,nhảy,verb
+zh,HSK1,Thể thao & Vận động,玩,wán,chơi đùa,verb
+zh,HSK1,Thể thao & Vận động,打球,dǎqiú,chơi bóng,verb
+zh,HSK1,Thể thao & Vận động,踢足球,tī zúqiú,đá bóng,verb
+zh,HSK1,Thể thao & Vận động,赢,yíng,chiến thắng,verb
+zh,HSK1,Thể thao & Vận động,输,shū,thua cuộc,verb
+zh,HSK1,Nghệ thuật & Giải trí,歌,gē,bài hát,noun
+zh,HSK1,Nghệ thuật & Giải trí,唱歌,chànggē,ca hát,verb
+zh,HSK1,Nghệ thuật & Giải trí,跳舞,tiàowǔ,nhảy múa,verb
+zh,HSK1,Nghệ thuật & Giải trí,画,huà,vẽ tranh,verb
+zh,HSK1,Nghệ thuật & Giải trí,故事,gùshi,câu chuyện,noun
+zh,HSK1,Nghệ thuật & Giải trí,演员,yǎnyuán,diễn viên,noun
+zh,HSK1,Nghệ thuật & Giải trí,钢琴,gāngqín,đàn dương cầm,noun
+zh,HSK1,Nghệ thuật & Giải trí,吉他,jítā,đàn ghi-ta,noun
+zh,HSK1,Nghệ thuật & Giải trí,艺术,yìshù,nghệ thuật,noun
+zh,HSK1,Nghệ thuật & Giải trí,画画,huàhuà,vẽ tranh hội họa,verb
+zh,HSK1,Nhà cửa & Mua sắm,沙发,shāfā,ghế sô-pha,noun
+zh,HSK1,Nhà cửa & Mua sắm,灯,dēng,cái đèn,noun
+zh,HSK1,Nhà cửa & Mua sắm,镜子,jìngzi,chiếc gương,noun
+zh,HSK1,Nhà cửa & Mua sắm,墙,qiáng,bức tường,noun
+zh,HSK1,Nhà cửa & Mua sắm,地板,dìbǎn,sàn nhà,noun
+zh,HSK1,Nhà cửa & Mua sắm,裙子,qúnzi,chiếc váy,noun
+zh,HSK1,Nhà cửa & Mua sắm,裤子,kùzi,quần dài,noun
+zh,HSK1,Nhà cửa & Mua sắm,袜子,wàzi,đôi tất,noun
+zh,HSK1,Nhà cửa & Mua sắm,外套,wàitào,áo khoác ngoài,noun
+zh,HSK1,Nhà cửa & Mua sắm,超市,chāoshì,siêu thị,noun
+zh,HSK2,Cảm xúc & Tính cách,兴奋,xīngfèn,hào hứng phấn khích,adjective
+zh,HSK2,Cảm xúc & Tính cách,担心,dānxīn,lo lắng,verb
+zh,HSK2,Cảm xúc & Tính cách,惊讶,jīngyà,ngạc nhiên,adjective
+zh,HSK2,Cảm xúc & Tính cách,骄傲,jiāo'ào,tự hào hoặc kiêu ngạo,adjective
+zh,HSK2,Cảm xúc & Tính cách,孤独,gūdú,cô đơn,adjective
+zh,HSK2,Cảm xúc & Tính cách,诚实,chéngshí,trung thực,adjective
+zh,HSK2,Cảm xúc & Tính cách,耐心,nàixīn,kiên nhẫn,adjective
+zh,HSK2,Cảm xúc & Tính cách,友好,yǒuhǎo,thân thiện,adjective
+zh,HSK2,Cảm xúc & Tính cách,害羞,hàixiū,ngại ngùng xấu hổ,adjective
+zh,HSK2,Cảm xúc & Tính cách,勇敢,yǒnggǎn,dũng cảm,adjective
+zh,HSK2,Cảm xúc & Tính cách,无聊,wúliáo,buồn chán tẻ nhạt,adjective
+zh,HSK2,Cảm xúc & Tính cách,懒,lǎn,lười biếng,adjective
+zh,HSK2,Thể thao & Vận động,羽毛球,yǔmáoqiú,cầu lông,noun
+zh,HSK2,Thể thao & Vận động,排球,páiqiú,bóng chuyền,noun
+zh,HSK2,Thể thao & Vận động,网球,wǎngqiú,quần vợt,noun
+zh,HSK2,Thể thao & Vận động,乒乓球,pīngpāngqiú,bóng bàn,noun
+zh,HSK2,Thể thao & Vận động,教练,jiàoliàn,huấn luyện viên,noun
+zh,HSK2,Thể thao & Vận động,体育馆,tǐyùguǎn,nhà thi đấu thể thao,noun
+zh,HSK2,Thể thao & Vận động,奖牌,jiǎngpái,huy chương,noun
+zh,HSK2,Thể thao & Vận động,比分,bǐfēn,tỷ số trận đấu,noun
+zh,HSK2,Thể thao & Vận động,健身房,jiànshēnfáng,phòng tập gym,noun
+zh,HSK2,Thể thao & Vận động,练习,liànxí,luyện tập,verb
+zh,HSK2,Thể thao & Vận động,冠军,guànjūn,nhà vô địch,noun
+zh,HSK2,Thể thao & Vận động,运动员,yùndòngyuán,vận động viên,noun
+zh,HSK2,Nghệ thuật & Giải trí,剧院,jùyuàn,nhà hát,noun
+zh,HSK2,Nghệ thuật & Giải trí,舞台,wǔtái,sân khấu,noun
+zh,HSK2,Nghệ thuật & Giải trí,观众,guānzhòng,khán giả,noun
+zh,HSK2,Nghệ thuật & Giải trí,歌手,gēshǒu,ca sĩ,noun
+zh,HSK2,Nghệ thuật & Giải trí,画家,huàjiā,họa sĩ,noun
+zh,HSK2,Nghệ thuật & Giải trí,小说,xiǎoshuō,tiểu thuyết,noun
+zh,HSK2,Nghệ thuật & Giải trí,诗,shī,bài thơ,noun
+zh,HSK2,Nghệ thuật & Giải trí,动画片,dònghuàpiàn,phim hoạt hình,noun
+zh,HSK2,Nghệ thuật & Giải trí,喜剧,xǐjù,phim hài kịch,noun
+zh,HSK2,Nghệ thuật & Giải trí,节日,jiérì,ngày lễ hội,noun
+zh,HSK2,Nghệ thuật & Giải trí,杂志,zázhì,tạp chí,noun
+zh,HSK2,Nghệ thuật & Giải trí,音乐会,yīnyuèhuì,buổi hòa nhạc,noun
+zh,HSK2,Nhà cửa & Mua sắm,公寓,gōngyù,căn hộ chung cư,noun
+zh,HSK2,Nhà cửa & Mua sắm,阳台,yángtái,ban công,noun
+zh,HSK2,Nhà cửa & Mua sắm,家具,jiājù,đồ nội thất,noun
+zh,HSK2,Nhà cửa & Mua sắm,冰箱,bīngxiāng,tủ lạnh,noun
+zh,HSK2,Nhà cửa & Mua sắm,窗帘,chuānglián,rèm cửa,noun
+zh,HSK2,Nhà cửa & Mua sắm,被子,bèizi,chiếc chăn,noun
+zh,HSK2,Nhà cửa & Mua sắm,枕头,zhěntou,chiếc gối,noun
+zh,HSK2,Nhà cửa & Mua sắm,毛衣,máoyī,áo len,noun
+zh,HSK2,Nhà cửa & Mua sắm,运动鞋,yùndòngxié,giày thể thao,noun
+zh,HSK2,Nhà cửa & Mua sắm,收银员,shōuyínyuán,nhân viên thu ngân,noun
+zh,HSK2,Nhà cửa & Mua sắm,退款,tuìkuǎn,hoàn tiền,verb
+zh,HSK2,Nhà cửa & Mua sắm,尺码,chǐmǎ,kích cỡ quần áo,noun
+zh,HSK3,Cảm xúc & Tính cách,嫉妒,jídù,ghen tị đố kỵ,verb
+zh,HSK3,Cảm xúc & Tính cách,感激,gǎnjī,biết ơn cảm kích,verb
+zh,HSK3,Cảm xúc & Tính cách,尴尬,gāngà,ngại ngùng lúng túng,adjective
+zh,HSK3,Cảm xúc & Tính cách,失望,shīwàng,thất vọng,adjective
+zh,HSK3,Cảm xúc & Tính cách,好奇,hàoqí,tò mò hiếu kỳ,adjective
+zh,HSK3,Cảm xúc & Tính cách,大方,dàfang,hào phóng rộng rãi,adjective
+zh,HSK3,Cảm xúc & Tính cách,固执,gùzhí,bướng bỉnh cố chấp,adjective
+zh,HSK3,Cảm xúc & Tính cách,可靠,kěkào,đáng tin cậy,adjective
+zh,HSK3,Cảm xúc & Tính cách,敏感,mǐngǎn,nhạy cảm,adjective
+zh,HSK3,Cảm xúc & Tính cách,细心,xìxīn,cẩn thận chu đáo,adjective
+zh,HSK3,Cảm xúc & Tính cách,幽默,yōumò,hài hước dí dỏm,adjective
+zh,HSK3,Cảm xúc & Tính cách,自信,zìxìn,tự tin,adjective
+zh,HSK3,Thể thao & Vận động,锦标赛,jǐnbiāosài,giải đấu vô địch,noun
+zh,HSK3,Thể thao & Vận động,裁判,cáipàn,trọng tài,noun
+zh,HSK3,Thể thao & Vận động,对手,duìshǒu,đối thủ,noun
+zh,HSK3,Thể thao & Vận động,奖杯,jiǎngbēi,chiếc cúp,noun
+zh,HSK3,Thể thao & Vận động,耐力,nàilì,sức bền dẻo dai,noun
+zh,HSK3,Thể thao & Vận động,马拉松,mǎlāsōng,chạy ma-ra-tông,noun
+zh,HSK3,Thể thao & Vận động,瑜伽,yújiā,bộ môn yoga,noun
+zh,HSK3,Thể thao & Vận động,拉伸,lāshēn,giãn cơ,verb
+zh,HSK3,Thể thao & Vận động,击败,jībài,đánh bại,verb
+zh,HSK3,Thể thao & Vận động,健身,jiànshēn,tập thể hình,verb
+zh,HSK3,Nghệ thuật & Giải trí,展览,zhǎnlǎn,buổi triển lãm,noun
+zh,HSK3,Nghệ thuật & Giải trí,雕塑,diāosù,tác phẩm điêu khắc,noun
+zh,HSK3,Nghệ thuật & Giải trí,交响乐团,jiāoxiǎng yuètuán,dàn nhạc giao hưởng,noun
+zh,HSK3,Nghệ thuật & Giải trí,导演,dǎoyǎn,đạo diễn,noun
+zh,HSK3,Nghệ thuật & Giải trí,剧本,jùběn,kịch bản,noun
+zh,HSK3,Nghệ thuật & Giải trí,纪录片,jìlùpiàn,phim tài liệu,noun
+zh,HSK3,Nghệ thuật & Giải trí,摄影,shèyǐng,nhiếp ảnh,noun
+zh,HSK3,Nghệ thuật & Giải trí,旋律,xuánlǜ,giai điệu,noun
+zh,HSK3,Nghệ thuật & Giải trí,歌词,gēcí,lời bài hát,noun
+zh,HSK3,Nghệ thuật & Giải trí,表演,biǎoyǎn,biểu diễn,verb
+zh,HSK3,Nghệ thuật & Giải trí,娱乐,yúlè,giải trí,noun
+zh,HSK3,Nghệ thuật & Giải trí,杰作,jiézuò,kiệt tác,noun
+zh,HSK3,Nhà cửa & Mua sắm,家电,jiādiàn,đồ điện gia dụng,noun
+zh,HSK3,Nhà cửa & Mua sắm,装修,zhuāngxiū,sửa sang trang trí nhà,verb
+zh,HSK3,Nhà cửa & Mua sắm,房贷,fángdài,khoản vay mua nhà,noun
+zh,HSK3,Nhà cửa & Mua sắm,租客,zūkè,người thuê nhà,noun
+zh,HSK3,Nhà cửa & Mua sắm,房东,fángdōng,chủ nhà cho thuê,noun
+zh,HSK3,Nhà cửa & Mua sắm,保修,bǎoxiū,chế độ bảo hành,noun
+zh,HSK3,Nhà cửa & Mua sắm,讨价还价,tǎojià huánjià,mặc cả trả giá,phrase
+zh,HSK3,Nhà cửa & Mua sắm,结账,jiézhàng,thanh toán tính tiền,verb
+zh,HSK3,Nhà cửa & Mua sắm,面料,miànliào,chất liệu vải,noun
+zh,HSK3,Nhà cửa & Mua sắm,配饰,pèishì,phụ kiện thời trang,noun
+zh,HSK3,Nhà cửa & Mua sắm,宽敞,kuānchang,rộng rãi thoáng đãng,adjective
+zh,HSK3,Nhà cửa & Mua sắm,购物中心,gòuwù zhōngxīn,trung tâm mua sắm,noun
+zh,HSK4,Cảm xúc & Tính cách,同理心,tónglǐxīn,sự đồng cảm,noun
+zh,HSK4,Cảm xúc & Tính cách,同情,tóngqíng,lòng trắc ẩn đồng cảm,verb
+zh,HSK4,Cảm xúc & Tính cách,沮丧,jǔsàng,chán nản thất vọng,adjective
+zh,HSK4,Cảm xúc & Tính cách,悲观,bēiguān,bi quan,adjective
+zh,HSK4,Cảm xúc & Tính cách,谦虚,qiānxū,khiêm tốn,adjective
+zh,HSK4,Cảm xúc & Tính cách,傲慢,àomàn,kiêu ngạo ngạo mạn,adjective
+zh,HSK4,Cảm xúc & Tính cách,真诚,zhēnchéng,chân thành,adjective
+zh,HSK4,Cảm xúc & Tính cách,坚定,jiāndìng,kiên định vững vàng,adjective
+zh,HSK4,Cảm xúc & Tính cách,谨慎,jǐnshèn,thận trọng cẩn mật,adjective
+zh,HSK4,Cảm xúc & Tính cách,魅力,mèilì,sức hút quyến rũ,noun
+zh,HSK4,Thể thao & Vận động,体能,tǐnéng,thể lực thể năng,noun
+zh,HSK4,Thể thao & Vận động,灵活度,línghuódù,độ linh hoạt nhanh nhẹn,noun
+zh,HSK4,Thể thao & Vận động,体育精神,tǐyù jīngshén,tinh thần thể thao,noun
+zh,HSK4,Thể thao & Vận động,晋级,jìnjí,vào vòng trong thăng hạng,verb
+zh,HSK4,Thể thao & Vận động,替补,tìbǔ,cầu thủ dự bị thay thế,noun
+zh,HSK4,Thể thao & Vận động,战术,zhànshù,chiến thuật thi đấu,noun
+zh,HSK4,Thể thao & Vận động,强度,qiángdù,cường độ tập luyện,noun
+zh,HSK4,Thể thao & Vận động,田径,tiánjìng,bộ môn điền kinh,noun
+zh,HSK4,Thể thao & Vận động,热身,rèshēn,khởi động làm nóng người,verb
+zh,HSK4,Thể thao & Vận động,纪录,jìlù,kỷ lục thể thao,noun
+zh,HSK4,Nghệ thuật & Giải trí,抽象,chōuxiàng,trừu tượng,adjective
+zh,HSK4,Nghệ thuật & Giải trí,当代,dāngdài,đương đại,noun
+zh,HSK4,Nghệ thuật & Giải trí,评论家,pínglùnjiā,nhà phê bình,noun
+zh,HSK4,Nghệ thuật & Giải trí,排练,páiliàn,tổng duyệt tập dượt,verb
+zh,HSK4,Nghệ thuật & Giải trí,流派,liúpài,trường phái thể loại,noun
+zh,HSK4,Nghệ thuật & Giải trí,情节,qíngjié,cốt truyện tình tiết,noun
+zh,HSK4,Nghệ thuật & Giải trí,主角,zhǔjué,nhân vật chính,noun
+zh,HSK4,Nghệ thuật & Giải trí,配乐,pèiyuè,nhạc nền nhạc phim,noun
+zh,HSK4,Nghệ thuật & Giải trí,编舞,biānwǔ,biên đạo múa,noun
+zh,HSK4,Nghệ thuật & Giải trí,画廊,huàláng,phòng trưng bày tranh,noun
+zh,HSK4,Nhà cửa & Mua sắm,建筑,jiànzhù,kiến trúc xây dựng,noun
+zh,HSK4,Nhà cửa & Mua sắm,室内设计,shìnèi shèjì,thiết kế nội thất,noun
+zh,HSK4,Nhà cửa & Mua sắm,极简,jíjiǎn,tối giản,adjective
+zh,HSK4,Nhà cửa & Mua sắm,零售,língshòu,bán lẻ,noun
+zh,HSK4,Nhà cửa & Mua sắm,批发,pīfā,bán buôn bán sỉ,noun
+zh,HSK4,Nhà cửa & Mua sắm,库存,kùcún,hàng tồn kho,noun
+zh,HSK4,Nhà cửa & Mua sắm,正品,zhèngpǐn,hàng chính hãng,noun
+zh,HSK4,Nhà cửa & Mua sắm,假货,jiǎhuò,hàng giả hàng nhái,noun
+zh,HSK4,Nhà cửa & Mua sắm,奢侈品,shēchǐpǐn,hàng xa xỉ phẩm,noun
+zh,HSK4,Nhà cửa & Mua sắm,耐用,nàiyòng,bền bỉ lâu hỏng,adjective
+zh,HSK5,Cảm xúc & Tính cách,无私,wúsī,vô tư không ích kỷ,adjective
+zh,HSK5,Cảm xúc & Tính cách,仁慈,réncí,nhân từ đức độ,adjective
+zh,HSK5,Cảm xúc & Tính cách,讽刺,fěngcì,châm biếm mỉa mai,verb
+zh,HSK5,Cảm xúc & Tính cách,狂喜,kuángxǐ,vui sướng tột độ,noun
+zh,HSK5,Cảm xúc & Tính cách,怨恨,yuànhèn,oán hận phẫn uất,noun
+zh,HSK5,Cảm xúc & Tính cách,宁静,níngjìng,thanh thản yên bình,adjective
+zh,HSK5,Cảm xúc & Tính cách,体贴,tǐtiē,chu đáo ân cần,adjective
+zh,HSK5,Cảm xúc & Tính cách,豁达,huòdá,rộng lượng phóng khoáng,adjective
+zh,HSK5,Cảm xúc & Tính cách,克制,kèzhì,kiềm chế tiết chế,verb
+zh,HSK5,Cảm xúc & Tính cách,钦佩,qīnpèi,khâm phục ngưỡng mộ,verb
+zh,HSK5,Nghệ thuật & Giải trí,先锋,xiānfēng,tiên phong phá cách,noun
+zh,HSK5,Nghệ thuật & Giải trí,漫画,mànhuà,truyện tranh biếm họa,noun
+zh,HSK5,Nghệ thuật & Giải trí,鉴赏家,jiànshǎngjiā,người sành sỏi thưởng thức,noun
+zh,HSK5,Nghệ thuật & Giải trí,策展,cèzhǎn,giám tuyển triển lãm,verb
+zh,HSK5,Nghệ thuật & Giải trí,即兴,jíxìng,ứng biến ngẫu hứng,adjective
+zh,HSK5,Nghệ thuật & Giải trí,独白,dúbái,đoạn độc thoại,noun
+zh,HSK5,Nghệ thuật & Giải trí,象征,xiàngzhēng,tượng trưng biểu tượng,verb
+zh,HSK5,Nghệ thuật & Giải trí,大师,dàshī,bậc thầy đại sư,noun
+zh,HSK5,Nghệ thuật & Giải trí,灵感,línggǎn,cảm hứng sáng tạo,noun
+zh,HSK5,Nghệ thuật & Giải trí,韵味,yùnwèi,dư vị nét duyên nghệ thuật,noun
+zh,HSK5,Thể thao & Vận động,肾上腺素,shènshàngxiànsù,hoóc-môn adrenaline,noun
+zh,HSK5,Thể thao & Vận động,敏捷性,mǐnjiéxìng,tính nhanh nhẹn linh hoạt,noun
+zh,HSK5,Thể thao & Vận động,拼搏,pīnbó,nỗ lực phấn đấu hết mình,verb
+zh,HSK5,Thể thao & Vận động,势头,shìtóu,đà tiến triển,noun
+zh,HSK5,Thể thao & Vận động,技巧,jìqiǎo,kỹ xảo kỹ năng khéo léo,noun
+zh,HSK5,Thể thao & Vận động,精力,jīnglì,tinh lực sức sống,noun
+zh,HSK5,Thể thao & Vận động,突破极限,tūpò jíxiàn,vượt qua giới hạn,phrase
+zh,HSK5,Thể thao & Vận động,团队协作,tuánduì xiézuò,phối hợp đồng đội,noun
+zh,HSK5,Thể thao & Vận động,竞技,jìngjì,thi đấu thể thao đỉnh cao,verb
+zh,HSK5,Thể thao & Vận động,康复训练,kāngfù xùnliàn,tập luyện phục hồi,noun
+zh,HSK5,Nhà cửa & Mua sắm,工匠,gōngjiàng,nghệ nhân thủ công,noun
+zh,HSK5,Nhà cửa & Mua sắm,定制,dìngzhì,đặt làm riêng theo yêu cầu,verb
+zh,HSK5,Nhà cửa & Mua sắm,精品店,jīngpǐndiàn,cửa hàng cao cấp,noun
+zh,HSK5,Nhà cửa & Mua sắm,消费主义,xiāofèi zhǔyì,chủ nghĩa tiêu dùng,noun
+zh,HSK5,Nhà cửa & Mua sắm,工艺,gōngyì,tay nghề kỹ thuật thủ công,noun
+zh,HSK5,Nhà cửa & Mua sắm,人体工学,réntǐ gōngxué,công thái học,noun
+zh,HSK5,Nhà cửa & Mua sắm,外立面,wàilìmiàn,mặt tiền tòa nhà,noun
+zh,HSK5,Nhà cửa & Mua sắm,华丽,huálì,xa hoa lộng lẫy,adjective
+zh,HSK5,Nhà cửa & Mua sắm,翻新,fānxīn,tân trang làm mới,verb
+zh,HSK5,Nhà cửa & Mua sắm,性价比,xìngjiàbǐ,tỷ lệ hiệu năng trên giá thành,noun
+zh,HSK6,Cảm xúc & Tính cách,和蔼,hé'ǎi,hòa nhã hiền hậu,adjective
+zh,HSK6,Cảm xúc & Tính cách,好斗,hàodòu,hiếu chiến hung hăng,adjective
+zh,HSK6,Cảm xúc & Tính cách,反复无常,fǎnfù wúcháng,thất thường hay thay đổi,phrase
+zh,HSK6,Cảm xúc & Tính cách,豪爽,háoshuǎng,hào sảng thẳng thắn,adjective
+zh,HSK6,Cảm xúc & Tính cách,羞怯,xiūqiè,rụt rè e thẹn,adjective
+zh,HSK6,Cảm xúc & Tính cách,热情洋溢,rèqíng yángyì,sôi nổi tràn đầy nhiệt huyết,phrase
+zh,HSK6,Cảm xúc & Tính cách,泰然自若,tàirán zìruò,điềm tĩnh bình thản trước biến cố,phrase
+zh,HSK6,Cảm xúc & Tính cách,无畏,wúwèi,gan dạ không sợ hãi,adjective
+zh,HSK6,Cảm xúc & Tính cách,诙谐,huīxié,hóm hỉnh duyên dáng,adjective
+zh,HSK6,Cảm xúc & Tính cách,沉郁,chényù,u uất trầm lắng,adjective
+zh,HSK6,Cảm xúc & Tính cách,顽固,wángù,ngoan cố bảo thủ,adjective
+zh,HSK6,Cảm xúc & Tính cách,淡定,dàndìng,bình tĩnh điềm nhiên,adjective
+zh,HSK6,Nghệ thuật & Giải trí,寓言,yùyán,truyện ngụ ngôn,noun
+zh,HSK6,Nghệ thuật & Giải trí,净化心灵,jìnghuà xīnlíng,thanh lọc tâm hồn,phrase
+zh,HSK6,Nghệ thuật & Giải trí,不和谐,bù héxié,bất hòa nghịch tai,adjective
+zh,HSK6,Nghệ thuật & Giải trí,折衷,zhézhōng,chiết trung dung hòa,verb
+zh,HSK6,Nghệ thuật & Giải trí,反传统,fǎn chuántǒng,phá vỡ truyền thống cũ,adjective
+zh,HSK6,Nghệ thuật & Giải trí,主旋律,zhǔ xuánlǜ,giai điệu chủ đạo,noun
+zh,HSK6,Nghệ thuật & Giải trí,代表作,dàibiǎozuò,tác phẩm tiêu biểu nhất đời,noun
+zh,HSK6,Nghệ thuật & Giải trí,模仿,mófǎng,mô phỏng bắt chước,verb
+zh,HSK6,Nghệ thuật & Giải trí,颂词,sòngcí,bài văn ca ngợi,noun
+zh,HSK6,Nghệ thuật & Giải trí,超现实主义,chāo xiànshí zhǔyì,chủ nghĩa siêu thực,noun
+zh,HSK6,Nghệ thuật & Giải trí,意境,yìjìng,ý cảnh chiều sâu nghệ thuật,noun
+zh,HSK6,Nghệ thuật & Giải trí,底蕴,dǐyùn,bề dày văn hóa nội hàm,noun
+zh,HSK6,Nhà cửa & Mua sắm,宏伟,hóngwěi,đồ sộ uy nghi,adjective
+zh,HSK6,Nhà cửa & Mua sắm,百货大楼,bǎihuò dàlóu,trung tâm bách hóa lớn,noun
+zh,HSK6,Nhà cửa & Mua sắm,花哨,huāshao,lòe loẹt sặc sỡ,adjective
+zh,HSK6,Nhà cửa & Mua sắm,时髦,shímáo,hợp thời trang sành điệu,adjective
+zh,HSK6,Nhà cửa & Mua sắm,精致,jīngzhì,tinh xảo công phu,adjective
+zh,HSK6,Nhà cửa & Mua sắm,富丽堂皇,fùlì tánghuáng,nguy nga tráng lệ,phrase
+zh,HSK6,Nhà cửa & Mua sắm,剪裁,jiǎncái,cắt may tạo dáng trang phục,noun
+zh,HSK6,Nhà cửa & Mua sắm,古朴,gǔpǔ,cổ kính mộc mạc,adjective
+zh,HSK6,Thể thao & Vận động,杂技,zájì,nghệ thuật xiếc nhào lộn,noun
+zh,HSK6,Thể thao & Vận động,不知疲倦,bùzhī píjuàn,không biết mệt mỏi,phrase
+zh,HSK6,Thể thao & Vận động,轻盈,qīngyíng,nhẹ nhàng uyển chuyển,adjective
+zh,HSK6,Thể thao & Vận động,矫健,jiǎojiàn,khỏe khoắn nhanh nhẹn,adjective
+zh,HSK6,Thể thao & Vận động,拳击,quánjī,môn quyền anh đấm bốc,noun
+zh,HSK6,Thể thao & Vận động,柔韧,róurèn,mềm dẻo dai sức,adjective
+zh,HSK6,Thể thao & Vận động,不屈不挠,bùqū bùnáo,kiên cường bất khuất,phrase
+zh,HSK6,Thể thao & Vận động,英勇,yīngyǒng,anh dũng quả cảm,adjective

@@ -14,10 +14,8 @@ class ExpandedVocabularySeeder extends Seeder
 {
     public function run(): void
     {
-        $files = [
-            database_path('seeders/data/english_vocab_pack.csv'),
-            database_path('seeders/data/chinese_vocab_pack.csv'),
-        ];
+        $files = glob(database_path('seeders/data/*.csv')) ?: [];
+        sort($files);
 
         $languagesByCode = Language::all()->keyBy(fn (Language $l) => strtolower($l->code));
         $levelsByKey = Level::all()->keyBy(fn (Level $lv) => $lv->language_id.':'.strtoupper($lv->code));
