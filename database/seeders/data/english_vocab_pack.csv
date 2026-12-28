@@ -1,0 +1,651 @@
+language_code,level_code,topic_name,word,phonetic,meaning_vi,part_of_speech
+en,A1,Sức khỏe & Cơ thể,head,/hed/,cái đầu,noun
+en,A1,Sức khỏe & Cơ thể,face,/feɪs/,khuôn mặt,noun
+en,A1,Sức khỏe & Cơ thể,eye,/aɪ/,mắt,noun
+en,A1,Sức khỏe & Cơ thể,ear,/ɪə(r)/,tai,noun
+en,A1,Sức khỏe & Cơ thể,nose,/nəʊz/,mũi,noun
+en,A1,Sức khỏe & Cơ thể,mouth,/maʊθ/,miệng,noun
+en,A1,Sức khỏe & Cơ thể,hand,/hænd/,bàn tay,noun
+en,A1,Sức khỏe & Cơ thể,arm,/ɑːm/,cánh tay,noun
+en,A1,Sức khỏe & Cơ thể,leg,/leɡ/,chân,noun
+en,A1,Sức khỏe & Cơ thể,foot,/fʊt/,bàn chân,noun
+en,A1,Sức khỏe & Cơ thể,heart,/hɑːt/,trái tim,noun
+en,A1,Sức khỏe & Cơ thể,hair,/heə(r)/,tóc,noun
+en,A1,Sức khỏe & Cơ thể,tooth,/tuːθ/,răng,noun
+en,A1,Sức khỏe & Cơ thể,doctor,/ˈdɒktə(r)/,bác sĩ,noun
+en,A1,Sức khỏe & Cơ thể,nurse,/nɜːs/,y tá,noun
+en,A1,Sức khỏe & Cơ thể,hospital,/ˈhɒspɪtl/,bệnh viện,noun
+en,A1,Sức khỏe & Cơ thể,sick,/sɪk/,bị ốm,adjective
+en,A1,Sức khỏe & Cơ thể,healthy,/ˈhelθi/,khỏe mạnh,adjective
+en,A1,Sức khỏe & Cơ thể,medicine,/ˈmedsn/,thuốc uống,noun
+en,A1,Sức khỏe & Cơ thể,pain,/peɪn/,cơn đau,noun
+en,A1,Thiên nhiên & Môi trường,sun,/sʌn/,mặt trời,noun
+en,A1,Thiên nhiên & Môi trường,moon,/muːn/,mặt trăng,noun
+en,A1,Thiên nhiên & Môi trường,star,/stɑː(r)/,ngôi sao,noun
+en,A1,Thiên nhiên & Môi trường,sky,/skaɪ/,bầu trời,noun
+en,A1,Thiên nhiên & Môi trường,cloud,/klaʊd/,đám mây,noun
+en,A1,Thiên nhiên & Môi trường,rain,/reɪn/,cơn mưa,noun
+en,A1,Thiên nhiên & Môi trường,snow,/snəʊ/,tuyết,noun
+en,A1,Thiên nhiên & Môi trường,wind,/wɪnd/,gió,noun
+en,A1,Thiên nhiên & Môi trường,tree,/triː/,cái cây,noun
+en,A1,Thiên nhiên & Môi trường,flower,/ˈflaʊə(r)/,bông hoa,noun
+en,A1,Thiên nhiên & Môi trường,grass,/ɡrɑːs/,cỏ,noun
+en,A1,Thiên nhiên & Môi trường,river,/ˈrɪvə(r)/,dòng sông,noun
+en,A1,Thiên nhiên & Môi trường,sea,/siː/,biển,noun
+en,A1,Thiên nhiên & Môi trường,mountain,/ˈmaʊntən/,ngọn núi,noun
+en,A1,Thiên nhiên & Môi trường,forest,/ˈfɒrɪst/,khu rừng,noun
+en,A1,Thiên nhiên & Môi trường,animal,/ˈænɪml/,động vật,noun
+en,A1,Thiên nhiên & Môi trường,dog,/dɒɡ/,con chó,noun
+en,A1,Thiên nhiên & Môi trường,cat,/kæt/,con mèo,noun
+en,A1,Thiên nhiên & Môi trường,bird,/bɜːd/,con chim,noun
+en,A1,Thiên nhiên & Môi trường,beach,/biːtʃ/,bãi biển,noun
+en,A1,Công nghệ & Internet,computer,/kəmˈpjuːtə(r)/,máy tính,noun
+en,A1,Công nghệ & Internet,laptop,/ˈlæptɒp/,máy tính xách tay,noun
+en,A1,Công nghệ & Internet,screen,/skriːn/,màn hình,noun
+en,A1,Công nghệ & Internet,keyboard,/ˈkiːbɔːd/,bàn phím,noun
+en,A1,Công nghệ & Internet,mouse,/maʊs/,chuột máy tính,noun
+en,A1,Công nghệ & Internet,camera,/ˈkæmrə/,máy ảnh,noun
+en,A1,Công nghệ & Internet,email,/ˈiːmeɪl/,thư điện tử,noun
+en,A1,Công nghệ & Internet,internet,/ˈɪntənet/,mạng internet,noun
+en,A1,Công nghệ & Internet,website,/ˈwebsaɪt/,trang web,noun
+en,A1,Công nghệ & Internet,video,/ˈvɪdiəʊ/,video,noun
+en,A1,Công nghệ & Internet,photo,/ˈfəʊtəʊ/,bức ảnh,noun
+en,A1,Công nghệ & Internet,music,/ˈmjuːzɪk/,âm nhạc,noun
+en,A1,Công nghệ & Internet,radio,/ˈreɪdiəʊ/,đài phát thanh,noun
+en,A1,Công nghệ & Internet,television,/ˈtelɪvɪʒn/,tivi,noun
+en,A1,Công nghệ & Internet,call,/kɔːl/,gọi điện,verb
+en,A1,Đời sống hàng ngày,room,/ruːm/,căn phòng,noun
+en,A1,Đời sống hàng ngày,bed,/bed/,cái giường,noun
+en,A1,Đời sống hàng ngày,table,/ˈteɪbl/,cái bàn,noun
+en,A1,Đời sống hàng ngày,chair,/tʃeə(r)/,cái ghế,noun
+en,A1,Đời sống hàng ngày,door,/dɔː(r)/,cánh cửa,noun
+en,A1,Đời sống hàng ngày,window,/ˈwɪndəʊ/,cửa sổ,noun
+en,A1,Đời sống hàng ngày,kitchen,/ˈkɪtʃɪn/,nhà bếp,noun
+en,A1,Đời sống hàng ngày,bathroom,/ˈbɑːθruːm/,phòng tắm,noun
+en,A1,Đời sống hàng ngày,key,/kiː/,chìa khóa,noun
+en,A1,Đời sống hàng ngày,bag,/bæɡ/,cái túi,noun
+en,A1,Đời sống hàng ngày,clothes,/kləʊðz/,quần áo,noun
+en,A1,Đời sống hàng ngày,shirt,/ʃɜːt/,áo sơ mi,noun
+en,A1,Đời sống hàng ngày,shoes,/ʃuːz/,đôi giày,noun
+en,A1,Đời sống hàng ngày,hat,/hæt/,cái mũ,noun
+en,A1,Đời sống hàng ngày,money,/ˈmʌni/,tiền bạc,noun
+en,A1,Đời sống hàng ngày,shop,/ʃɒp/,cửa hàng,noun
+en,A1,Đời sống hàng ngày,market,/ˈmɑːkɪt/,khu chợ,noun
+en,A1,Đời sống hàng ngày,buy,/baɪ/,mua,verb
+en,A1,Đời sống hàng ngày,sell,/sel/,bán,verb
+en,A1,Đời sống hàng ngày,cook,/kʊk/,nấu ăn,verb
+en,A1,Đời sống hàng ngày,wash,/wɒʃ/,rửa, giặt,verb
+en,A1,Đời sống hàng ngày,open,/ˈəʊpən/,mở,verb
+en,A1,Đời sống hàng ngày,close,/kləʊz/,đóng,verb
+en,A1,Đời sống hàng ngày,eat,/iːt/,ăn,verb
+en,A1,Đời sống hàng ngày,drink,/drɪŋk/,uống,verb
+en,A2,Sức khỏe & Cơ thể,stomach,/ˈstʌmək/,dạ dày, bụng,noun
+en,A2,Sức khỏe & Cơ thể,shoulder,/ˈʃəʊldə(r)/,vai,noun
+en,A2,Sức khỏe & Cơ thể,knee,/niː/,đầu gối,noun
+en,A2,Sức khỏe & Cơ thể,neck,/nek/,cái cổ,noun
+en,A2,Sức khỏe & Cơ thể,back,/bæk/,cái lưng,noun
+en,A2,Sức khỏe & Cơ thể,finger,/ˈfɪŋɡə(r)/,ngón tay,noun
+en,A2,Sức khỏe & Cơ thể,blood,/blʌd/,máu,noun
+en,A2,Sức khỏe & Cơ thể,skin,/skɪn/,làn da,noun
+en,A2,Sức khỏe & Cơ thể,fever,/ˈfiːvə(r)/,cơn sốt,noun
+en,A2,Sức khỏe & Cơ thể,cough,/kɒf/,ho,verb
+en,A2,Sức khỏe & Cơ thể,headache,/ˈhedeɪk/,đau đầu,noun
+en,A2,Sức khỏe & Cơ thể,toothache,/ˈtuːθeɪk/,đau răng,noun
+en,A2,Sức khỏe & Cơ thể,pharmacy,/ˈfɑːməsi/,hiệu thuốc,noun
+en,A2,Sức khỏe & Cơ thể,dentist,/ˈdentɪst/,nha sĩ,noun
+en,A2,Sức khỏe & Cơ thể,clinic,/ˈklɪnɪk/,phòng khám,noun
+en,A2,Sức khỏe & Cơ thể,diet,/ˈdaɪət/,chế độ ăn kiêng,noun
+en,A2,Sức khỏe & Cơ thể,weight,/weɪt/,cân nặng,noun
+en,A2,Sức khỏe & Cơ thể,sleepy,/ˈsliːpi/,buồn ngủ,adjective
+en,A2,Sức khỏe & Cơ thể,hurt,/hɜːt/,làm đau, bị đau,verb
+en,A2,Sức khỏe & Cơ thể,breathe,/briːð/,hít thở,verb
+en,A2,Công nghệ & Internet,password,/ˈpɑːswɜːd/,mật khẩu,noun
+en,A2,Công nghệ & Internet,username,/ˈjuːzəneɪm/,tên đăng nhập,noun
+en,A2,Công nghệ & Internet,download,/ˌdaʊnˈləʊd/,tải xuống,verb
+en,A2,Công nghệ & Internet,upload,/ˌʌpˈləʊd/,tải lên,verb
+en,A2,Công nghệ & Internet,search,/sɜːtʃ/,tìm kiếm,verb
+en,A2,Công nghệ & Internet,click,/klɪk/,nhấp chuột,verb
+en,A2,Công nghệ & Internet,battery,/ˈbætri/,pin,noun
+en,A2,Công nghệ & Internet,charger,/ˈtʃɑːdʒə(r)/,bộ sạc,noun
+en,A2,Công nghệ & Internet,headphones,/ˈhedfəʊnz/,tai nghe chụp đầu,noun
+en,A2,Công nghệ & Internet,printer,/ˈprɪntə(r)/,máy in,noun
+en,A2,Công nghệ & Internet,tablet,/ˈtæblət/,máy tính bảng,noun
+en,A2,Công nghệ & Internet,software,/ˈsɒftweə(r)/,phần mềm,noun
+en,A2,Công nghệ & Internet,hardware,/ˈhɑːdweə(r)/,phần cứng,noun
+en,A2,Công nghệ & Internet,folder,/ˈfəʊldə(r)/,thư mục,noun
+en,A2,Công nghệ & Internet,file,/faɪl/,tệp tin,noun
+en,A2,Công nghệ & Internet,link,/lɪŋk/,đường dẫn, liên kết,noun
+en,A2,Công nghệ & Internet,online,/ˌɒnˈlaɪn/,trực tuyến,adjective
+en,A2,Công nghệ & Internet,offline,/ˌɒfˈlaɪn/,ngoại tuyến,adjective
+en,A2,Công nghệ & Internet,share,/ʃeə(r)/,chia sẻ,verb
+en,A2,Công nghệ & Internet,delete,/dɪˈliːt/,xóa bỏ,verb
+en,A2,Thiên nhiên & Môi trường,island,/ˈaɪlənd/,hòn đảo,noun
+en,A2,Thiên nhiên & Môi trường,lake,/leɪk/,cái hồ,noun
+en,A2,Thiên nhiên & Môi trường,ocean,/ˈəʊʃn/,đại dương,noun
+en,A2,Thiên nhiên & Môi trường,desert,/ˈdezət/,sa mạc,noun
+en,A2,Thiên nhiên & Môi trường,valley,/ˈvæli/,thung lũng,noun
+en,A2,Thiên nhiên & Môi trường,hill,/hɪl/,ngọn đồi,noun
+en,A2,Thiên nhiên & Môi trường,storm,/stɔːm/,cơn bão,noun
+en,A2,Thiên nhiên & Môi trường,thunder,/ˈθʌndə(r)/,tiếng sấm,noun
+en,A2,Thiên nhiên & Môi trường,lightning,/ˈlaɪtnɪŋ/,tia chớp,noun
+en,A2,Thiên nhiên & Môi trường,fog,/fɒɡ/,sương mù,noun
+en,A2,Thiên nhiên & Môi trường,season,/ˈsiːzn/,mùa trong năm,noun
+en,A2,Thiên nhiên & Môi trường,spring,/sprɪŋ/,mùa xuân,noun
+en,A2,Thiên nhiên & Môi trường,summer,/ˈsʌmə(r)/,mùa hè,noun
+en,A2,Thiên nhiên & Môi trường,autumn,/ˈɔːtəm/,mùa thu,noun
+en,A2,Thiên nhiên & Môi trường,winter,/ˈwɪntə(r)/,mùa đông,noun
+en,A2,Thiên nhiên & Môi trường,leaf,/liːf/,chiếc lá,noun
+en,A2,Thiên nhiên & Môi trường,root,/ruːt/,rễ cây,noun
+en,A2,Thiên nhiên & Môi trường,earth,/ɜːθ/,trái đất, đất,noun
+en,A2,Thiên nhiên & Môi trường,planet,/ˈplænɪt/,hành tinh,noun
+en,A2,Thiên nhiên & Môi trường,nature,/ˈneɪtʃə(r)/,thiên nhiên,noun
+en,A2,Kinh tế & Xã hội,bank,/bæŋk/,ngân hàng,noun
+en,A2,Kinh tế & Xã hội,cash,/kæʃ/,tiền mặt,noun
+en,A2,Kinh tế & Xã hội,coin,/kɔɪn/,đồng xu,noun
+en,A2,Kinh tế & Xã hội,bill,/bɪl/,hóa đơn,noun
+en,A2,Kinh tế & Xã hội,price,/praɪs/,giá cả,noun
+en,A2,Kinh tế & Xã hội,cost,/kɒst/,chi phí,noun
+en,A2,Kinh tế & Xã hội,cheap,/tʃiːp/,rẻ tiền,adjective
+en,A2,Kinh tế & Xã hội,expensive,/ɪkˈspensɪv/,đắt đỏ,adjective
+en,A2,Kinh tế & Xã hội,discount,/ˈdɪskaʊnt/,giảm giá,noun
+en,A2,Kinh tế & Xã hội,customer,/ˈkʌstəmə(r)/,khách hàng,noun
+en,A2,Kinh tế & Xã hội,receipt,/rɪˈsiːt/,biên lai,noun
+en,A2,Kinh tế & Xã hội,wallet,/ˈwɒlɪt/,ví tiền,noun
+en,A2,Kinh tế & Xã hội,credit card,/ˈkredɪt kɑːd/,thẻ tín dụng,noun
+en,A2,Kinh tế & Xã hội,pay,/peɪ/,thanh toán, trả tiền,verb
+en,A2,Kinh tế & Xã hội,save,/seɪv/,tiết kiệm,verb
+en,A2,Kinh tế & Xã hội,spend,/spend/,chi tiêu,verb
+en,A2,Kinh tế & Xã hội,police,/pəˈliːs/,cảnh sát,noun
+en,A2,Kinh tế & Xã hội,law,/lɔː/,pháp luật,noun
+en,A2,Kinh tế & Xã hội,rule,/ruːl/,quy tắc,noun
+en,A2,Kinh tế & Xã hội,community,/kəˈmjuːnəti/,cộng đồng,noun
+en,A2,Đồ ăn & Thức uống,soup,/suːp/,món súp, canh,noun
+en,A2,Đồ ăn & Thức uống,salad,/ˈsæləd/,món gỏi, salad,noun
+en,A2,Đồ ăn & Thức uống,cheese,/tʃiːz/,phô mai,noun
+en,A2,Đồ ăn & Thức uống,butter,/ˈbʌtə(r)/,bơ,noun
+en,A2,Đồ ăn & Thức uống,sugar,/ˈʃʊɡə(r)/,đường ăn,noun
+en,A2,Đồ ăn & Thức uống,salt,/sɔːlt/,muối,noun
+en,A2,Đồ ăn & Thức uống,pepper,/ˈpepə(r)/,hạt tiêu,noun
+en,A2,Đồ ăn & Thức uống,noodles,/ˈnuːdlz/,mì sợi,noun
+en,A2,Đồ ăn & Thức uống,beef,/biːf/,thịt bò,noun
+en,A2,Đồ ăn & Thức uống,pork,/pɔːk/,thịt lợn,noun
+en,A2,Đồ ăn & Thức uống,juice,/dʒuːs/,nước ép trái cây,noun
+en,A2,Đồ ăn & Thức uống,cake,/keɪk/,bánh ngọt,noun
+en,A2,Đồ ăn & Thức uống,cookie,/ˈkʊki/,bánh quy,noun
+en,A2,Đồ ăn & Thức uống,snack,/snæk/,đồ ăn vặt,noun
+en,A2,Đồ ăn & Thức uống,sweet,/swiːt/,ngọt,adjective
+en,B1,Sức khỏe & Cơ thể,symptom,/ˈsɪmptəm/,triệu chứng,noun
+en,B1,Sức khỏe & Cơ thể,treatment,/ˈtriːtmənt/,sự điều trị,noun
+en,B1,Sức khỏe & Cơ thể,surgery,/ˈsɜːdʒəri/,ca phẫu thuật,noun
+en,B1,Sức khỏe & Cơ thể,allergy,/ˈælədʒi/,dị ứng,noun
+en,B1,Sức khỏe & Cơ thể,infection,/ɪnˈfekʃn/,sự nhiễm trùng,noun
+en,B1,Sức khỏe & Cơ thể,vaccine,/ˈvæksiːn/,vắc-xin,noun
+en,B1,Sức khỏe & Cơ thể,prescription,/prɪˈskrɪpʃn/,đơn thuốc,noun
+en,B1,Sức khỏe & Cơ thể,patient,/ˈpeɪʃnt/,bệnh nhân,noun
+en,B1,Sức khỏe & Cơ thể,emergency,/iˈmɜːdʒənsi/,trường hợp khẩn cấp,noun
+en,B1,Sức khỏe & Cơ thể,ambulance,/ˈæmbjələns/,xe cứu thương,noun
+en,B1,Sức khỏe & Cơ thể,muscle,/ˈmʌsl/,cơ bắp,noun
+en,B1,Sức khỏe & Cơ thể,bone,/bəʊn/,xương,noun
+en,B1,Sức khỏe & Cơ thể,brain,/breɪn/,não bộ,noun
+en,B1,Sức khỏe & Cơ thể,lung,/lʌŋ/,phổi,noun
+en,B1,Sức khỏe & Cơ thể,mental,/ˈmentl/,thuộc tinh thần,adjective
+en,B1,Sức khỏe & Cơ thể,stress,/stres/,căng thẳng,noun
+en,B1,Sức khỏe & Cơ thể,recover,/rɪˈkʌvə(r)/,hồi phục,verb
+en,B1,Sức khỏe & Cơ thể,prevent,/prɪˈvent/,ngăn ngừa,verb
+en,B1,Sức khỏe & Cơ thể,fitness,/ˈfɪtnəs/,thể lực, sự cân đối,noun
+en,B1,Sức khỏe & Cơ thể,injury,/ˈɪndʒəri/,chấn thương,noun
+en,B1,Công nghệ & Internet,application,/ˌæplɪˈkeɪʃn/,ứng dụng,noun
+en,B1,Công nghệ & Internet,database,/ˈdeɪtəbeɪs/,cơ sở dữ liệu,noun
+en,B1,Công nghệ & Internet,network,/ˈnetwɜːk/,mạng lưới,noun
+en,B1,Công nghệ & Internet,server,/ˈsɜːvə(r)/,máy chủ,noun
+en,B1,Công nghệ & Internet,browser,/ˈbraʊzə(r)/,trình duyệt web,noun
+en,B1,Công nghệ & Internet,security,/sɪˈkjʊərəti/,bảo mật, an ninh,noun
+en,B1,Công nghệ & Internet,privacy,/ˈprɪvəsi/,quyền riêng tư,noun
+en,B1,Công nghệ & Internet,backup,/ˈbækʌp/,bản sao lưu,noun
+en,B1,Công nghệ & Internet,update,/ˌʌpˈdeɪt/,cập nhật,verb
+en,B1,Công nghệ & Internet,install,/ɪnˈstɔːl/,cài đặt,verb
+en,B1,Công nghệ & Internet,device,/dɪˈvaɪs/,thiết bị,noun
+en,B1,Công nghệ & Internet,wireless,/ˈwaɪələs/,không dây,adjective
+en,B1,Công nghệ & Internet,digital,/ˈdɪdʒɪtl/,kỹ thuật số,adjective
+en,B1,Công nghệ & Internet,platform,/ˈplætfɔːm/,nền tảng,noun
+en,B1,Công nghệ & Internet,account,/əˈkaʊnt/,tài khoản,noun
+en,B1,Công nghệ & Internet,notification,/ˌnəʊtɪfɪˈkeɪʃn/,thông báo,noun
+en,B1,Công nghệ & Internet,subscribe,/səbˈskraɪb/,đăng ký theo dõi,verb
+en,B1,Công nghệ & Internet,stream,/striːm/,phát trực tuyến,verb
+en,B1,Công nghệ & Internet,signal,/ˈsɪɡnəl/,tín hiệu,noun
+en,B1,Công nghệ & Internet,bug,/bʌɡ/,lỗi phần mềm,noun
+en,B1,Thiên nhiên & Môi trường,pollution,/pəˈluːʃn/,sự ô nhiễm,noun
+en,B1,Thiên nhiên & Môi trường,recycle,/ˌriːˈsaɪkl/,tái chế,verb
+en,B1,Thiên nhiên & Môi trường,climate,/ˈklaɪmət/,khí hậu,noun
+en,B1,Thiên nhiên & Môi trường,temperature,/ˈtemprətʃə(r)/,nhiệt độ,noun
+en,B1,Thiên nhiên & Môi trường,energy,/ˈenədʒi/,năng lượng,noun
+en,B1,Thiên nhiên & Môi trường,solar,/ˈsəʊlə(r)/,thuộc mặt trời,adjective
+en,B1,Thiên nhiên & Môi trường,wildlife,/ˈwaɪldlaɪf/,động vật hoang dã,noun
+en,B1,Thiên nhiên & Môi trường,species,/ˈspiːʃiːz/,loài sinh vật,noun
+en,B1,Thiên nhiên & Môi trường,flood,/flʌd/,lũ lụt,noun
+en,B1,Thiên nhiên & Môi trường,drought,/draʊt/,hạn hán,noun
+en,B1,Thiên nhiên & Môi trường,earthquake,/ˈɜːθkweɪk/,động đất,noun
+en,B1,Thiên nhiên & Môi trường,volcano,/vɒlˈkeɪnəʊ/,núi lửa,noun
+en,B1,Thiên nhiên & Môi trường,protect,/prəˈtekt/,bảo vệ,verb
+en,B1,Thiên nhiên & Môi trường,destroy,/dɪˈstrɔɪ/,phá hủy,verb
+en,B1,Thiên nhiên & Môi trường,waste,/weɪst/,rác thải, lãng phí,noun
+en,B1,Thiên nhiên & Môi trường,plastic,/ˈplæstɪk/,nhựa,noun
+en,B1,Thiên nhiên & Môi trường,oxygen,/ˈɒksɪdʒən/,khí oxy,noun
+en,B1,Thiên nhiên & Môi trường,soil,/sɔɪl/,đất trồng,noun
+en,B1,Thiên nhiên & Môi trường,crop,/krɒp/,vụ mùa, cây trồng,noun
+en,B1,Thiên nhiên & Môi trường,landscape,/ˈlændskeɪp/,cảnh quan,noun
+en,B1,Kinh tế & Xã hội,economy,/ɪˈkɒnəmi/,nền kinh tế,noun
+en,B1,Kinh tế & Xã hội,budget,/ˈbʌdʒɪt/,ngân sách,noun
+en,B1,Kinh tế & Xã hội,profit,/ˈprɒfɪt/,lợi nhuận,noun
+en,B1,Kinh tế & Xã hội,loss,/lɒs/,khoản lỗ, sự mất mát,noun
+en,B1,Kinh tế & Xã hội,tax,/tæks/,thuế,noun
+en,B1,Kinh tế & Xã hội,loan,/ləʊn/,khoản vay,noun
+en,B1,Kinh tế & Xã hội,debt,/det/,nợ nần,noun
+en,B1,Kinh tế & Xã hội,invest,/ɪnˈvest/,đầu tư,verb
+en,B1,Kinh tế & Xã hội,contract,/ˈkɒntrækt/,hợp đồng,noun
+en,B1,Kinh tế & Xã hội,industry,/ˈɪndəstri/,ngành công nghiệp,noun
+en,B1,Kinh tế & Xã hội,product,/ˈprɒdʌkt/,sản phẩm,noun
+en,B1,Kinh tế & Xã hội,service,/ˈsɜːvɪs/,dịch vụ,noun
+en,B1,Kinh tế & Xã hội,brand,/brænd/,thương hiệu,noun
+en,B1,Kinh tế & Xã hội,advertise,/ˈædvətaɪz/,quảng cáo,verb
+en,B1,Kinh tế & Xã hội,citizen,/ˈsɪtɪzn/,công dân,noun
+en,B1,Kinh tế & Xã hội,government,/ˈɡʌvənmənt/,chính phủ,noun
+en,B1,Kinh tế & Xã hội,election,/ɪˈlekʃn/,cuộc bầu cử,noun
+en,B1,Kinh tế & Xã hội,charity,/ˈtʃærəti/,tổ chức từ thiện,noun
+en,B1,Kinh tế & Xã hội,volunteer,/ˌvɒlənˈtɪə(r)/,tình nguyện viên,noun
+en,B1,Kinh tế & Xã hội,culture,/ˈkʌltʃə(r)/,văn hóa,noun
+en,B2,Sức khỏe & Cơ thể,diagnosis,/ˌdaɪəɡˈnəʊsɪs/,sự chẩn đoán,noun
+en,B2,Sức khỏe & Cơ thể,chronic,/ˈkrɒnɪk/,mãn tính,adjective
+en,B2,Sức khỏe & Cơ thể,immune,/ɪˈmjuːn/,miễn dịch,adjective
+en,B2,Sức khỏe & Cơ thể,metabolism,/məˈtæbəlɪzəm/,quá trình trao đổi chất,noun
+en,B2,Sức khỏe & Cơ thể,therapy,/ˈθerəpi/,liệu pháp điều trị,noun
+en,B2,Sức khỏe & Cơ thể,rehabilitation,/ˌriːəˌbɪlɪˈteɪʃn/,phục hồi chức năng,noun
+en,B2,Sức khỏe & Cơ thể,fatigue,/fəˈtiːɡ/,sự mệt mỏi kiệt sức,noun
+en,B2,Sức khỏe & Cơ thể,insomnia,/ɪnˈsɒmniə/,chứng mất ngủ,noun
+en,B2,Sức khỏe & Cơ thể,disorder,/dɪsˈɔːdə(r)/,rối loạn,noun
+en,B2,Sức khỏe & Cơ thể,well-being,/ˈwel biːɪŋ/,sức khỏe và hạnh phúc,noun
+en,B2,Công nghệ & Internet,algorithm,/ˈælɡərɪðəm/,thuật toán,noun
+en,B2,Công nghệ & Internet,automation,/ˌɔːtəˈmeɪʃn/,tự động hóa,noun
+en,B2,Công nghệ & Internet,encryption,/ɪnˈkrɪpʃn/,sự mã hóa,noun
+en,B2,Công nghệ & Internet,cybersecurity,/ˌsaɪbəsɪˈkjʊərəti/,an ninh mạng,noun
+en,B2,Công nghệ & Internet,bandwidth,/ˈbændwɪdθ/,băng thông,noun
+en,B2,Công nghệ & Internet,interface,/ˈɪntəfeɪs/,giao diện,noun
+en,B2,Công nghệ & Internet,prototype,/ˈprəʊtətaɪp/,nguyên mẫu,noun
+en,B2,Công nghệ & Internet,innovate,/ˈɪnəveɪt/,đổi mới sáng tạo,verb
+en,B2,Công nghệ & Internet,optimize,/ˈɒptɪmaɪz/,tối ưu hóa,verb
+en,B2,Công nghệ & Internet,integrate,/ˈɪntɪɡreɪt/,tích hợp,verb
+en,B2,Thiên nhiên & Môi trường,ecosystem,/ˈiːkəʊsɪstəm/,hệ sinh thái,noun
+en,B2,Thiên nhiên & Môi trường,biodiversity,/ˌbaɪəʊdaɪˈvɜːsəti/,đa dạng sinh học,noun
+en,B2,Thiên nhiên & Môi trường,conservation,/ˌkɒnsəˈveɪʃn/,sự bảo tồn,noun
+en,B2,Thiên nhiên & Môi trường,emission,/iˈmɪʃn/,khí thải,noun
+en,B2,Thiên nhiên & Môi trường,renewable,/rɪˈnjuːəbl/,có thể tái tạo,adjective
+en,B2,Thiên nhiên & Môi trường,deforestation,/ˌdiːˌfɒrɪˈsteɪʃn/,nạn phá rừng,noun
+en,B2,Thiên nhiên & Môi trường,habitat,/ˈhæbɪtæt/,môi trường sống,noun
+en,B2,Thiên nhiên & Môi trường,extinct,/ɪkˈstɪŋkt/,tuyệt chủng,adjective
+en,B2,Thiên nhiên & Môi trường,atmosphere,/ˈætməsfɪə(r)/,khí quyển,noun
+en,B2,Thiên nhiên & Môi trường,glacier,/ˈɡlæsiə(r)/,sông băng,noun
+en,B2,Kinh tế & Xã hội,inflation,/ɪnˈfleɪʃn/,lạm phát,noun
+en,B2,Kinh tế & Xã hội,recession,/rɪˈseʃn/,suy thoái kinh tế,noun
+en,B2,Kinh tế & Xã hội,revenue,/ˈrevənjuː/,doanh thu,noun
+en,B2,Kinh tế & Xã hội,shareholder,/ˈʃeəhəʊldə(r)/,cổ đông,noun
+en,B2,Kinh tế & Xã hội,entrepreneur,/ˌɒntrəprəˈnɜː(r)/,doanh nhân khởi nghiệp,noun
+en,B2,Kinh tế & Xã hội,competition,/ˌkɒmpəˈtɪʃn/,sự cạnh tranh,noun
+en,B2,Kinh tế & Xã hội,regulation,/ˌreɡjuˈleɪʃn/,quy định, sự điều tiết,noun
+en,B2,Kinh tế & Xã hội,policy,/ˈpɒləsi/,chính sách,noun
+en,B2,Kinh tế & Xã hội,inequality,/ˌɪnɪˈkwɒləti/,sự bất bình đẳng,noun
+en,B2,Kinh tế & Xã hội,welfare,/ˈwelfeə(r)/,phúc lợi xã hội,noun
+en,B2,Giao tiếp cơ bản,articulate,/ɑːˈtɪkjuleɪt/,diễn đạt rõ ràng,verb
+en,B2,Giao tiếp cơ bản,clarify,/ˈklærəfaɪ/,làm rõ,verb
+en,B2,Giao tiếp cơ bản,emphasize,/ˈemfəsaɪz/,nhấn mạnh,verb
+en,B2,Giao tiếp cơ bản,summarize,/ˈsʌməraɪz/,tóm tắt,verb
+en,B2,Giao tiếp cơ bản,feedback,/ˈfiːdbæk/,phản hồi,noun
+en,B2,Giao tiếp cơ bản,misunderstanding,/ˌmɪsʌndəˈstændɪŋ/,sự hiểu lầm,noun
+en,B2,Giao tiếp cơ bản,compromise,/ˈkɒmprəmaɪz/,thỏa hiệp,verb
+en,B2,Giao tiếp cơ bản,convince,/kənˈvɪns/,thuyết phục,verb
+en,B2,Giao tiếp cơ bản,acknowledge,/əkˈnɒlɪdʒ/,thừa nhận, ghi nhận,verb
+en,B2,Giao tiếp cơ bản,diplomatic,/ˌdɪpləˈmætɪk/,khéo léo, ngoại giao,adjective
+en,C1,Công việc & Học tập,acumen,/ˈækjəmən/,sự nhạy bén trong kinh doanh,noun
+en,C1,Công việc & Học tập,allocate,/ˈæləkeɪt/,phân bổ,verb
+en,C1,Công việc & Học tập,benchmark,/ˈbentʃmɑːk/,tiêu chuẩn đối chiếu,noun
+en,C1,Công việc & Học tập,comprehensive,/ˌkɒmprɪˈhensɪv/,toàn diện,adjective
+en,C1,Công việc & Học tập,consensus,/kənˈsensəs/,sự đồng thuận,noun
+en,C1,Công việc & Học tập,delegate,/ˈdelɪɡeɪt/,ủy quyền, giao phó,verb
+en,C1,Công việc & Học tập,diligent,/ˈdɪlɪdʒənt/,siêng năng, cần mẫn,adjective
+en,C1,Công việc & Học tập,discrepancy,/dɪˈskrepənsi/,sự khác biệt, sai lệch,noun
+en,C1,Công việc & Học tập,empirical,/ɪmˈpɪrɪkl/,dựa trên thực nghiệm,adjective
+en,C1,Công việc & Học tập,expertise,/ˌekspɜːˈtiːz/,chuyên môn sâu,noun
+en,C1,Công việc & Học tập,feasible,/ˈfiːzəbl/,khả thi,adjective
+en,C1,Công việc & Học tập,hypothesis,/haɪˈpɒθəsɪs/,giả thuyết,noun
+en,C1,Công việc & Học tập,incentive,/ɪnˈsentɪv/,động lực, khuyến khích,noun
+en,C1,Công việc & Học tập,initiative,/ɪˈnɪʃətɪv/,sáng kiến, tính chủ động,noun
+en,C1,Công việc & Học tập,methodology,/ˌmeθəˈdɒlədʒi/,phương pháp luận,noun
+en,C1,Công việc & Học tập,proficiency,/prəˈfɪʃnsi/,sự thành thạo,noun
+en,C1,Công việc & Học tập,rigorous,/ˈrɪɡərəs/,nghiêm ngặt, khắt khe,adjective
+en,C1,Công việc & Học tập,streamline,/ˈstriːmlaɪn/,tinh gọn, hợp lý hóa,verb
+en,C1,Công việc & Học tập,synergy,/ˈsɪnədʒi/,sức mạnh cộng hưởng,noun
+en,C1,Công việc & Học tập,viable,/ˈvaɪəbl/,có khả năng tồn tại, khả thi,adjective
+en,C1,Kinh tế & Xã hội,affluent,/ˈæfluənt/,giàu có, sung túc,adjective
+en,C1,Kinh tế & Xã hội,austerity,/ɔːˈsterəti/,chính sách thắt lưng buộc bụng,noun
+en,C1,Kinh tế & Xã hội,bureaucracy,/bjʊəˈrɒkrəsi/,bộ máy quan liêu,noun
+en,C1,Kinh tế & Xã hội,commodity,/kəˈmɒdəti/,hàng hóa cơ bản,noun
+en,C1,Kinh tế & Xã hội,deficit,/ˈdefɪsɪt/,sự thâm hụt,noun
+en,C1,Kinh tế & Xã hội,demographic,/ˌdeməˈɡræfɪk/,thuộc nhân khẩu học,adjective
+en,C1,Kinh tế & Xã hội,disparity,/dɪˈspærəti/,sự chênh lệch,noun
+en,C1,Kinh tế & Xã hội,fiscal,/ˈfɪskl/,thuộc tài khóa,adjective
+en,C1,Kinh tế & Xã hội,governance,/ˈɡʌvənəns/,sự quản trị,noun
+en,C1,Kinh tế & Xã hội,infrastructure,/ˈɪnfrəstrʌktʃə(r)/,cơ sở hạ tầng,noun
+en,C1,Kinh tế & Xã hội,legislation,/ˌledʒɪsˈleɪʃn/,pháp chế, luật pháp,noun
+en,C1,Kinh tế & Xã hội,lucrative,/ˈluːkrətɪv/,sinh lời cao,adjective
+en,C1,Kinh tế & Xã hội,monopoly,/məˈnɒpəli/,độc quyền,noun
+en,C1,Kinh tế & Xã hội,philanthropy,/fɪˈlænθrəpi/,hoạt động bác ái, từ thiện,noun
+en,C1,Kinh tế & Xã hội,prosperity,/prɒˈsperəti/,sự thịnh vượng,noun
+en,C1,Kinh tế & Xã hội,subsidy,/ˈsʌbsədi/,khoản trợ cấp,noun
+en,C1,Kinh tế & Xã hội,surplus,/ˈsɜːpləs/,thặng dư,noun
+en,C1,Kinh tế & Xã hội,tariff,/ˈtærɪf/,thuế quan,noun
+en,C1,Kinh tế & Xã hội,transparent,/trænsˈpærənt/,minh bạch,adjective
+en,C1,Kinh tế & Xã hội,volatile,/ˈvɒlətaɪl/,dễ biến động,adjective
+en,C1,Công nghệ & Internet,architecture,/ˈɑːkɪtektʃə(r)/,kiến trúc hệ thống,noun
+en,C1,Công nghệ & Internet,autonomous,/ɔːˈtɒnəməs/,tự hành, tự chủ,adjective
+en,C1,Công nghệ & Internet,breakthrough,/ˈbreɪkθruː/,bước đột phá,noun
+en,C1,Công nghệ & Internet,compatibility,/kəmˌpætəˈbɪləti/,tính tương thích,noun
+en,C1,Công nghệ & Internet,deployment,/dɪˈplɔɪmənt/,sự triển khai,noun
+en,C1,Công nghệ & Internet,disruptive,/dɪsˈrʌptɪv/,mang tính đột phá thay đổi cục diện,adjective
+en,C1,Công nghệ & Internet,latency,/ˈleɪtənsi/,độ trễ,noun
+en,C1,Công nghệ & Internet,obsolete,/ˌɒbsəˈliːt/,lỗi thời,adjective
+en,C1,Công nghệ & Internet,redundant,/rɪˈdʌndənt/,dư thừa, dự phòng,adjective
+en,C1,Công nghệ & Internet,scalable,/ˈskeɪləbl/,có khả năng mở rộng,adjective
+en,C1,Công nghệ & Internet,simulation,/ˌsɪmjuˈleɪʃn/,sự mô phỏng,noun
+en,C1,Công nghệ & Internet,surveillance,/sɜːˈveɪləns/,sự giám sát,noun
+en,C1,Công nghệ & Internet,synchronize,/ˈsɪŋkrənaɪz/,đồng bộ hóa,verb
+en,C1,Công nghệ & Internet,ubiquitous,/juːˈbɪkwɪtəs/,có mặt ở khắp nơi,adjective
+en,C1,Công nghệ & Internet,vulnerability,/ˌvʌlnərəˈbɪləti/,lỗ hổng bảo mật, sự dễ tổn thương,noun
+en,C1,Thiên nhiên & Môi trường,catastrophic,/ˌkætəˈstrɒfɪk/,thảm khốc,adjective
+en,C1,Thiên nhiên & Môi trường,contaminate,/kənˈtæmɪneɪt/,làm ô nhiễm, nhiễm bẩn,verb
+en,C1,Thiên nhiên & Môi trường,deplete,/dɪˈpliːt/,làm cạn kiệt,verb
+en,C1,Thiên nhiên & Môi trường,ecological,/ˌiːkəˈlɒdʒɪkl/,thuộc sinh thái học,adjective
+en,C1,Thiên nhiên & Môi trường,erosion,/ɪˈrəʊʒn/,sự xói mòn,noun
+en,C1,Thiên nhiên & Môi trường,finite,/ˈfaɪnaɪt/,hữu hạn,adjective
+en,C1,Thiên nhiên & Môi trường,mitigate,/ˈmɪtɪɡeɪt/,giảm thiểu, làm dịu bớt,verb
+en,C1,Thiên nhiên & Môi trường,phenomenon,/fəˈnɒmɪnən/,hiện tượng,noun
+en,C1,Thiên nhiên & Môi trường,preservation,/ˌprezəˈveɪʃn/,sự gìn giữ, bảo quản,noun
+en,C1,Thiên nhiên & Môi trường,resilient,/rɪˈzɪliənt/,kiên cường, có khả năng phục hồi,adjective
+en,C1,Giao tiếp cơ bản,ambiguous,/æmˈbɪɡjuəs/,mơ hồ, đa nghĩa,adjective
+en,C1,Giao tiếp cơ bản,assertive,/əˈsɜːtɪv/,quyết đoán,adjective
+en,C1,Giao tiếp cơ bản,coherent,/kəʊˈhɪərənt/,mạch lạc, chặt chẽ,adjective
+en,C1,Giao tiếp cơ bản,concise,/kənˈsaɪs/,ngắn gọn, súc tích,adjective
+en,C1,Giao tiếp cơ bản,eloquent,/ˈeləkwənt/,hùng biện, lưu loát,adjective
+en,C1,Giao tiếp cơ bản,implication,/ˌɪmplɪˈkeɪʃn/,hàm ý, hệ lụy,noun
+en,C1,Giao tiếp cơ bản,nuance,/ˈnjuːɑːns/,sắc thái tinh tế,noun
+en,C1,Giao tiếp cơ bản,rhetoric,/ˈretərɪk/,tu từ học, lời nói hoa mỹ,noun
+en,C1,Giao tiếp cơ bản,subtle,/ˈsʌtl/,tinh tế, khó nhận thấy,adjective
+en,C1,Giao tiếp cơ bản,tactful,/ˈtæktfl/,khéo léo, tế nhị,adjective
+en,C1,Sức khỏe & Cơ thể,alleviate,/əˈliːvieɪt/,làm giảm nhẹ cơn đau,verb
+en,C1,Sức khỏe & Cơ thể,cognitive,/ˈkɒɡnətɪv/,thuộc nhận thức,adjective
+en,C1,Sức khỏe & Cơ thể,contagious,/kənˈteɪdʒəs/,dễ lây lan,adjective
+en,C1,Sức khỏe & Cơ thể,deteriorate,/dɪˈtɪəriəreɪt/,xấu đi, suy giảm,verb
+en,C1,Sức khỏe & Cơ thể,epidemic,/ˌepɪˈdemɪk/,dịch bệnh,noun
+en,C1,Sức khỏe & Cơ thể,longevity,/lɒnˈdʒevəti/,tuổi thọ cao,noun
+en,C1,Sức khỏe & Cơ thể,nutritionist,/njuˈtrɪʃənɪst/,chuyên gia dinh dưỡng,noun
+en,C1,Sức khỏe & Cơ thể,preventive,/prɪˈventɪv/,mang tính phòng ngừa,adjective
+en,C1,Sức khỏe & Cơ thể,sedentary,/ˈsedntri/,ít vận động,adjective
+en,C1,Sức khỏe & Cơ thể,vitality,/vaɪˈtæləti/,sức sống, sinh lực,noun
+en,C2,Giao tiếp cơ bản,acquiesce,/ˌækwiˈes/,ngầm chấp thuận,verb
+en,C2,Giao tiếp cơ bản,candid,/ˈkændɪd/,thẳng thắn, chân thật,adjective
+en,C2,Giao tiếp cơ bản,cogent,/ˈkəʊdʒənt/,có sức thuyết phục cao,adjective
+en,C2,Giao tiếp cơ bản,convoluted,/ˌkɒnvəˈluːtɪd/,rắc rối, phức tạp,adjective
+en,C2,Giao tiếp cơ bản,disseminate,/dɪˈsemɪneɪt/,phổ biến, truyền bá,verb
+en,C2,Giao tiếp cơ bản,equivocal,/ɪˈkwɪvəkl/,mập mờ, nước đôi,adjective
+en,C2,Giao tiếp cơ bản,euphemism,/ˈjuːfəmɪzəm/,cách nói giảm nói tránh,noun
+en,C2,Giao tiếp cơ bản,lucid,/ˈluːsɪd/,sáng suốt, rõ ràng dễ hiểu,adjective
+en,C2,Giao tiếp cơ bản,magnanimous,/mæɡˈnænɪməs/,độ lượng, cao thượng,adjective
+en,C2,Giao tiếp cơ bản,ostensible,/ɒˈstensəbl/,bề ngoài, có vẻ như,adjective
+en,C2,Giao tiếp cơ bản,perspicacious,/ˌpɜːspɪˈkeɪʃəs/,sắc sảo, tinh tường,adjective
+en,C2,Giao tiếp cơ bản,reticent,/ˈretɪsnt/,ít nói, dè dặt,adjective
+en,C2,Giao tiếp cơ bản,succinct,/səkˈsɪŋkt/,cô đọng, ngắn gọn,adjective
+en,C2,Giao tiếp cơ bản,tacit,/ˈtæsɪt/,ngầm hiểu, không nói ra,adjective
+en,C2,Giao tiếp cơ bản,verbose,/vɜːˈbəʊs/,dài dòng, rườm rà,adjective
+en,C2,Công việc & Học tập,alacrity,/əˈlækrəti/,sự nhanh nhẹn, hăng hái,noun
+en,C2,Công việc & Học tập,assiduous,/əˈsɪdʒuəs/,chuyên cần, tỉ mỉ,adjective
+en,C2,Công việc & Học tập,corroborate,/kəˈrɒbəreɪt/,chứng thực, củng cố bằng chứng,verb
+en,C2,Công việc & Học tập,dichotomy,/daɪˈkɒtəmi/,sự phân đôi đối lập,noun
+en,C2,Công việc & Học tập,erudite,/ˈerudaɪt/,uyên bác, học rộng,adjective
+en,C2,Công việc & Học tập,fastidious,/fæˈstɪdiəs/,kỹ tính, cầu toàn,adjective
+en,C2,Công việc & Học tập,idiosyncrasy,/ˌɪdiəˈsɪŋkrəsi/,nét đặc trưng riêng biệt,noun
+en,C2,Công việc & Học tập,inexorable,/ɪnˈeksərəbl/,không thể ngăn cản,adjective
+en,C2,Công việc & Học tập,meticulous,/məˈtɪkjələs/,tỉ mỉ, cẩn trọng từng chi tiết,adjective
+en,C2,Công việc & Học tập,paradigm,/ˈpærədaɪm/,mô thức, hệ hình,noun
+en,C2,Công việc & Học tập,pragmatic,/præɡˈmætɪk/,thực dụng, thực tế,adjective
+en,C2,Công việc & Học tập,prescient,/ˈpresiənt/,có tầm nhìn tiên đoán trước,adjective
+en,C2,Công việc & Học tập,quintessential,/ˌkwɪntɪˈsenʃl/,điển hình, tinh túy nhất,adjective
+en,C2,Công việc & Học tập,scrutinize,/ˈskruːtənaɪz/,xem xét kỹ lưỡng,verb
+en,C2,Công việc & Học tập,tenacious,/təˈneɪʃəs/,kiên định, bền bỉ,adjective
+en,C2,Kinh tế & Xã hội,altruism,/ˈæltruɪzəm/,lòng vị tha,noun
+en,C2,Kinh tế & Xã hội,anachronism,/əˈnækrənɪzəm/,sự lỗi thời lạc hậu,noun
+en,C2,Kinh tế & Xã hội,arbitrage,/ˈɑːbɪtrɑːʒ/,kinh doanh chênh lệch giá,noun
+en,C2,Kinh tế & Xã hội,capitulate,/kəˈpɪtʃuleɪt/,đầu hàng, nhượng bộ,verb
+en,C2,Kinh tế & Xã hội,conglomerate,/kənˈɡlɒmərət/,tập đoàn đa ngành,noun
+en,C2,Kinh tế & Xã hội,egalitarian,/iˌɡælɪˈteəriən/,bình đẳng,adjective
+en,C2,Kinh tế & Xã hội,hegemony,/hɪˈɡeməni/,quyền bá chủ,noun
+en,C2,Kinh tế & Xã hội,impunity,/ɪmˈpjuːnəti/,sự miễn bị trừng phạt,noun
+en,C2,Kinh tế & Xã hội,meritocracy,/ˌmerɪˈtɒkrəsi/,chế độ trọng dụng nhân tài,noun
+en,C2,Kinh tế & Xã hội,oligarchy,/ˈɒlɪɡɑːki/,chế độ đầu sỏ,noun
+en,C2,Kinh tế & Xã hội,ostracize,/ˈɒstrəsaɪz/,tẩy chay, khai trừ,verb
+en,C2,Kinh tế & Xã hội,plutocracy,/pluːˈtɒkrəsi/,chế độ tài phiệt,noun
+en,C2,Kinh tế & Xã hội,reciprocity,/ˌresɪˈprɒsəti/,sự có đi có lại, tương hỗ,noun
+en,C2,Kinh tế & Xã hội,sovereignty,/ˈsɒvrənti/,chủ quyền quốc gia,noun
+en,C2,Kinh tế & Xã hội,ubiquity,/juːˈbɪkwəti/,sự phổ biến khắp nơi,noun
+en,C2,Đời sống hàng ngày,ephemeral,/ɪˈfemərəl/,phù du, ngắn ngủi,adjective
+en,C2,Đời sống hàng ngày,equanimity,/ˌekwəˈnɪməti/,sự bình thản, điềm tĩnh,noun
+en,C2,Đời sống hàng ngày,esoteric,/ˌesəˈterɪk/,bí truyền, khó hiểu,adjective
+en,C2,Đời sống hàng ngày,gregarious,/ɡrɪˈɡeəriəs/,hòa đồng, thích giao du,adjective
+en,C2,Đời sống hàng ngày,harbinger,/ˈhɑːbɪndʒə(r)/,điềm báo trước,noun
+en,C2,Đời sống hàng ngày,impetuous,/ɪmˈpetʃuəs/,bốc đồng, hấp tấp,adjective
+en,C2,Đời sống hàng ngày,insatiable,/ɪnˈseɪʃəbl/,không thể thỏa mãn,adjective
+en,C2,Đời sống hàng ngày,labyrinth,/ˈlæbərɪnθ/,mê cung,noun
+en,C2,Đời sống hàng ngày,melancholy,/ˈmelənkəli/,nỗi u sầu, buồn bã,noun
+en,C2,Đời sống hàng ngày,nonchalant,/ˈnɒnʃələnt/,thờ ơ, điềm nhiên,adjective
+en,C2,Đời sống hàng ngày,panacea,/ˌpænəˈsiːə/,thuốc chữa bách bệnh, giải pháp vạn năng,noun
+en,C2,Đời sống hàng ngày,serendipity,/ˌserənˈdɪpəti/,sự tình cờ may mắn,noun
+en,C2,Đời sống hàng ngày,stoic,/ˈstəʊɪk/,khắc kỷ, chịu đựng bình thản,adjective
+en,C2,Đời sống hàng ngày,transient,/ˈtrænziənt/,thoáng qua, tạm thời,adjective
+en,C2,Đời sống hàng ngày,vicarious,/vɪˈkeəriəs/,cảm nhận gián tiếp qua người khác,adjective
+en,A1,Công việc & Học tập,pen,/pen/,cây bút mực,noun
+en,A1,Công việc & Học tập,pencil,/ˈpensl/,bút chì,noun
+en,A1,Công việc & Học tập,paper,/ˈpeɪpə(r)/,giấy,noun
+en,A1,Công việc & Học tập,desk,/desk/,bàn học, bàn làm việc,noun
+en,A1,Công việc & Học tập,class,/klɑːs/,lớp học,noun
+en,A1,Công việc & Học tập,lesson,/ˈlesn/,bài học,noun
+en,A1,Công việc & Học tập,test,/test/,bài kiểm tra,noun
+en,A1,Công việc & Học tập,job,/dʒɒb/,công việc, nghề nghiệp,noun
+en,A1,Công việc & Học tập,work,/wɜːk/,làm việc,verb
+en,A1,Công việc & Học tập,learn,/lɜːn/,học hỏi,verb
+en,A1,Du lịch & Giao thông,car,/kɑː(r)/,xe ô tô,noun
+en,A1,Du lịch & Giao thông,bike,/baɪk/,xe đạp,noun
+en,A1,Du lịch & Giao thông,boat,/bəʊt/,chiếc thuyền,noun
+en,A1,Du lịch & Giao thông,ship,/ʃɪp/,con tàu lớn,noun
+en,A1,Du lịch & Giao thông,plane,/pleɪn/,máy bay,noun
+en,A1,Du lịch & Giao thông,station,/ˈsteɪʃn/,nhà ga, trạm xe,noun
+en,A1,Du lịch & Giao thông,road,/rəʊd/,con đường,noun
+en,A1,Du lịch & Giao thông,bridge,/brɪdʒ/,cây cầu,noun
+en,A1,Du lịch & Giao thông,park,/pɑːk/,công viên,noun
+en,A1,Du lịch & Giao thông,city,/ˈsɪti/,thành phố,noun
+en,A2,Công việc & Học tập,university,/ˌjuːnɪˈvɜːsəti/,trường đại học,noun
+en,A2,Công việc & Học tập,library,/ˈlaɪbrəri/,thư viện,noun
+en,A2,Công việc & Học tập,exam,/ɪɡˈzæm/,kỳ thi,noun
+en,A2,Công việc & Học tập,grade,/ɡreɪd/,điểm số, lớp,noun
+en,A2,Công việc & Học tập,subject,/ˈsʌbdʒɪkt/,môn học,noun
+en,A2,Công việc & Học tập,project,/ˈprɒdʒekt/,dự án,noun
+en,A2,Công việc & Học tập,team,/tiːm/,nhóm, đội,noun
+en,A2,Công việc & Học tập,boss,/bɒs/,sếp, ông chủ,noun
+en,A2,Công việc & Học tập,staff,/stɑːf/,nhân viên,noun
+en,A2,Công việc & Học tập,career,/kəˈrɪə(r)/,sự nghiệp,noun
+en,A2,Du lịch & Giao thông,subway,/ˈsʌbweɪ/,tàu điện ngầm,noun
+en,A2,Du lịch & Giao thông,traffic,/ˈtræfɪk/,giao thông,noun
+en,A2,Du lịch & Giao thông,journey,/ˈdʒɜːni/,hành trình,noun
+en,A2,Du lịch & Giao thông,trip,/trɪp/,chuyến đi ngắn,noun
+en,A2,Du lịch & Giao thông,holiday,/ˈhɒlədeɪ/,kỳ nghỉ,noun
+en,A2,Du lịch & Giao thông,guide,/ɡaɪd/,hướng dẫn viên,noun
+en,A2,Du lịch & Giao thông,museum,/mjuˈziːəm/,bảo tàng,noun
+en,A2,Du lịch & Giao thông,castle,/ˈkɑːsl/,lâu đài,noun
+en,A2,Du lịch & Giao thông,bridge,/brɪdʒ/,cầu đường,noun
+en,A2,Du lịch & Giao thông,arrive,/əˈraɪv/,đến nơi,verb
+en,B1,Gia đình,generation,/ˌdʒenəˈreɪʃn/,thế hệ,noun
+en,B1,Gia đình,relative,/ˈrelətɪv/,họ hàng, người thân,noun
+en,B1,Gia đình,marriage,/ˈmærɪdʒ/,hôn nhân,noun
+en,B1,Gia đình,divorce,/dɪˈvɔːs/,sự ly hôn,noun
+en,B1,Gia đình,childhood,/ˈtʃaɪldhʊd/,tuổi thơ,noun
+en,B1,Gia đình,teenager,/ˈtiːneɪdʒə(r)/,thanh thiếu niên,noun
+en,B1,Gia đình,adult,/ˈædʌlt/,người trưởng thành,noun
+en,B1,Gia đình,elderly,/ˈeldəli/,người cao tuổi,adjective
+en,B1,Gia đình,raise,/reɪz/,nuôi dưỡng,verb
+en,B1,Gia đình,support,/səˈpɔːt/,hỗ trợ, ủng hộ,verb
+en,B1,Công việc & Học tập,certificate,/səˈtɪfɪkət/,chứng chỉ,noun
+en,B1,Công việc & Học tập,scholarship,/ˈskɒləʃɪp/,học bổng,noun
+en,B1,Công việc & Học tập,research,/rɪˈsɜːtʃ/,nghiên cứu,noun
+en,B1,Công việc & Học tập,lecture,/ˈlektʃə(r)/,bài giảng,noun
+en,B1,Công việc & Học tập,degree,/dɪˈɡriː/,bằng cấp,noun
+en,B1,Công việc & Học tập,resume,/ˈrezjuːmeɪ/,sơ yếu lý lịch,noun
+en,B1,Công việc & Học tập,candidate,/ˈkændɪdət/,ứng viên,noun
+en,B1,Công việc & Học tập,employer,/ɪmˈplɔɪə(r)/,nhà tuyển dụng,noun
+en,B1,Công việc & Học tập,employee,/ɪmˈplɔɪiː/,nhân viên, người lao động,noun
+en,B1,Công việc & Học tập,retire,/rɪˈtaɪə(r)/,nghỉ hưu,verb
+en,B2,Gia đình,upbringing,/ˈʌpbrɪŋɪŋ/,sự nuôi dạy từ nhỏ,noun
+en,B2,Gia đình,heritage,/ˈherɪtɪdʒ/,di sản, truyền thống,noun
+en,B2,Gia đình,sibling,/ˈsɪblɪŋ/,anh chị em ruột,noun
+en,B2,Gia đình,offspring,/ˈɒfsprɪŋ/,con cháu, hậu duệ,noun
+en,B2,Gia đình,affection,/əˈfekʃn/,tình cảm yêu mến,noun
+en,B2,Gia đình,nurture,/ˈnɜːtʃə(r)/,nuôi dưỡng, chăm sóc,verb
+en,B2,Gia đình,bond,/bɒnd/,mối gắn kết,noun
+en,B2,Gia đình,ancestor,/ˈænsestə(r)/,tổ tiên,noun
+en,B2,Gia đình,descendant,/dɪˈsendənt/,hậu duệ,noun
+en,B2,Gia đình,household,/ˈhaʊshəʊld/,hộ gia đình,noun
+en,B2,Đồ ăn & Thức uống,cuisine,/kwɪˈziːn/,nền ẩm thực,noun
+en,B2,Đồ ăn & Thức uống,beverage,/ˈbevərɪdʒ/,đồ uống,noun
+en,B2,Đồ ăn & Thức uống,organic,/ɔːˈɡænɪk/,hữu cơ,adjective
+en,B2,Đồ ăn & Thức uống,preservative,/prɪˈzɜːvətɪv/,chất bảo quản,noun
+en,B2,Đồ ăn & Thức uống,digest,/daɪˈdʒest/,tiêu hóa,verb
+en,B2,Đồ ăn & Thức uống,ferment,/fəˈment/,lên men,verb
+en,B2,Đồ ăn & Thức uống,gourmet,/ˈɡʊəmeɪ/,sành ăn, cao cấp,adjective
+en,B2,Đồ ăn & Thức uống,delicacy,/ˈdelɪkəsi/,món đặc sản,noun
+en,B2,Đồ ăn & Thức uống,portion,/ˈpɔːʃn/,khẩu phần ăn,noun
+en,B2,Đồ ăn & Thức uống,malnutrition,/ˌmælnjuˈtrɪʃn/,suy dinh dưỡng,noun
+en,A1,Giao tiếp cơ bản,yes,/jes/,vâng, có,adverb
+en,A1,Giao tiếp cơ bản,no,/nəʊ/,không,adverb
+en,A1,Giao tiếp cơ bản,thanks,/θæŋks/,cảm ơn (thân mật),interjection
+en,A1,Giao tiếp cơ bản,speak,/spiːk/,nói chuyện,verb
+en,A1,Giao tiếp cơ bản,listen,/ˈlɪsn/,lắng nghe,verb
+en,A1,Giao tiếp cơ bản,ask,/ɑːsk/,hỏi,verb
+en,A1,Giao tiếp cơ bản,answer,/ˈɑːnsə(r)/,trả lời,verb
+en,A1,Giao tiếp cơ bản,understand,/ˌʌndəˈstænd/,hiểu,verb
+en,A1,Giao tiếp cơ bản,know,/nəʊ/,biết,verb
+en,A1,Giao tiếp cơ bản,like,/laɪk/,thích,verb
+en,A2,Giao tiếp cơ bản,agree,/əˈɡriː/,đồng ý,verb
+en,A2,Giao tiếp cơ bản,disagree,/ˌdɪsəˈɡriː/,không đồng ý,verb
+en,A2,Giao tiếp cơ bản,explain,/ɪkˈspleɪn/,giải thích,verb
+en,A2,Giao tiếp cơ bản,discuss,/dɪˈskʌs/,thảo luận,verb
+en,A2,Giao tiếp cơ bản,promise,/ˈprɒmɪs/,hứa hẹn,verb
+en,A2,Giao tiếp cơ bản,suggest,/səˈdʒest/,gợi ý, đề nghị,verb
+en,A2,Giao tiếp cơ bản,reply,/rɪˈplaɪ/,hồi đáp,verb
+en,A2,Giao tiếp cơ bản,greet,/ɡriːt/,chào hỏi,verb
+en,A2,Giao tiếp cơ bản,chat,/tʃæt/,tán gẫu, trò chuyện,verb
+en,A2,Giao tiếp cơ bản,smile,/smaɪl/,mỉm cười,verb
+en,B1,Đời sống hàng ngày,volunteer,/ˌvɒlənˈtɪə(r)/,làm tình nguyện,verb
+en,B1,Đời sống hàng ngày,celebrate,/ˈselɪbreɪt/,ăn mừng, kỷ niệm,verb
+en,B1,Đời sống hàng ngày,organize,/ˈɔːɡənaɪz/,tổ chức, sắp xếp,verb
+en,B1,Đời sống hàng ngày,decorate,/ˈdekəreɪt/,trang trí,verb
+en,B1,Đời sống hàng ngày,repair,/rɪˈpeə(r)/,sửa chữa,verb
+en,B1,Đời sống hàng ngày,deliver,/dɪˈlɪvə(r)/,giao hàng,verb
+en,B1,Đời sống hàng ngày,collect,/kəˈlekt/,thu thập, sưu tầm,verb
+en,B1,Đời sống hàng ngày,manage,/ˈmænɪdʒ/,quản lý, xoay xở,verb
+en,B1,Đời sống hàng ngày,prefer,/prɪˈfɜː(r)/,thích hơn,verb
+en,B1,Đời sống hàng ngày,relax,/rɪˈlæks/,thư giãn,verb
+en,C1,Du lịch & Giao thông,congestion,/kənˈdʒestʃən/,tình trạng tắc nghẽn giao thông,noun
+en,C1,Du lịch & Giao thông,excursion,/ɪkˈskɜːʃn/,chuyến du ngoạn ngắn,noun
+en,C1,Du lịch & Giao thông,expedition,/ˌekspəˈdɪʃn/,cuộc thám hiểm,noun
+en,C1,Du lịch & Giao thông,cosmopolitan,/ˌkɒzməˈpɒlɪtən/,mang tính quốc tế, đa văn hóa,adjective
+en,C1,Du lịch & Giao thông,picturesque,/ˌpɪktʃəˈresk/,đẹp như tranh vẽ,adjective
+en,C1,Du lịch & Giao thông,transit,/ˈtrænzɪt/,sự quá cảnh, vận chuyển,noun
+en,C1,Du lịch & Giao thông,aviation,/ˌeɪviˈeɪʃn/,ngành hàng không,noun
+en,C1,Du lịch & Giao thông,maritime,/ˈmærɪtaɪm/,thuộc hàng hải,adjective
+en,C1,Du lịch & Giao thông,nomadic,/nəʊˈmædɪk/,du mục, hay di chuyển,adjective
+en,C1,Du lịch & Giao thông,wanderlust,/ˈwɒndəlʌst/,niềm đam mê xê dịch,noun
+en,C2,Thiên nhiên & Môi trường,anthropogenic,/ˌænθrəpəˈdʒenɪk/,do con người gây ra,adjective
+en,C2,Thiên nhiên & Môi trường,arboreal,/ɑːˈbɔːriəl/,sống trên cây, thuộc cây cối,adjective
+en,C2,Thiên nhiên & Môi trường,barren,/ˈbærən/,cằn cỗi, hoang vu,adjective
+en,C2,Thiên nhiên & Môi trường,cataclysm,/ˈkætəklɪzəm/,đại hồng thủy, biến cố lớn,noun
+en,C2,Thiên nhiên & Môi trường,desiccate,/ˈdesɪkeɪt/,làm khô hạn,verb
+en,C2,Thiên nhiên & Môi trường,flora,/ˈflɔːrə/,hệ thực vật,noun
+en,C2,Thiên nhiên & Môi trường,fauna,/ˈfɔːnə/,hệ động vật,noun
+en,C2,Thiên nhiên & Môi trường,indigenous,/ɪnˈdɪdʒənəs/,bản địa,adjective
+en,C2,Thiên nhiên & Môi trường,pristine,/ˈprɪstiːn/,nguyên sơ, tinh khôi,adjective
+en,C2,Thiên nhiên & Môi trường,verdant,/ˈvɜːdnt/,xanh tươi, mơn mởn,adjective
+en,C2,Công nghệ & Internet,cryptography,/krɪpˈtɒɡrəfi/,mật mã học,noun
+en,C2,Công nghệ & Internet,heuristic,/hjuəˈrɪstɪk/,dựa trên kinh nghiệm khám phá,adjective
+en,C2,Công nghệ & Internet,interoperability,/ˌɪntərˌɒpərəˈbɪləti/,khả năng tương tác liên hệ thống,noun
+en,C2,Công nghệ & Internet,nanotechnology,/ˌnænəʊtekˈnɒlədʒi/,công nghệ nano,noun
+en,C2,Công nghệ & Internet,obfuscate,/ˈɒbfʌskeɪt/,làm rối mã, gây khó hiểu,verb
+en,C2,Công nghệ & Internet,proprietary,/prəˈpraɪətri/,độc quyền sở hữu,adjective
+en,C2,Công nghệ & Internet,quantum,/ˈkwɒntəm/,lượng tử,noun
+en,C2,Công nghệ & Internet,telemetry,/təˈlemətri/,đo đạc từ xa,noun
+en,C2,Công nghệ & Internet,throughput,/ˈθruːpʊt/,thông lượng xử lý,noun
+en,C2,Công nghệ & Internet,virtualization,/ˌvɜːtʃuəlaɪˈzeɪʃn/,công nghệ ảo hóa,noun
+en,A1,Gia đình,baby,/ˈbeɪbi/,em bé,noun
+en,A1,Gia đình,child,/tʃaɪld/,đứa trẻ,noun
+en,A1,Gia đình,boy,/bɔɪ/,cậu bé,noun
+en,A1,Gia đình,girl,/ɡɜːl/,cô bé,noun
+en,A1,Gia đình,man,/mæn/,người đàn ông,noun
+en,A1,Gia đình,woman,/ˈwʊmən/,người phụ nữ,noun
+en,A1,Gia đình,home,/həʊm/,tổ ấm, nhà,noun
+en,A1,Gia đình,love,/lʌv/,tình yêu thương,noun
+en,A1,Đồ ăn & Thức uống,orange,/ˈɒrɪndʒ/,quả cam,noun
+en,A1,Đồ ăn & Thức uống,grape,/ɡreɪp/,quả nho,noun
+en,A1,Đồ ăn & Thức uống,tomato,/təˈmɑːtəʊ/,quả cà chua,noun
+en,A1,Đồ ăn & Thức uống,potato,/pəˈteɪtəʊ/,củ khoai tây,noun
+en,A1,Đồ ăn & Thức uống,meat,/miːt/,thịt,noun
+en,A1,Đồ ăn & Thức uống,fruit,/fruːt/,trái cây,noun
+en,A1,Đồ ăn & Thức uống,dinner,/ˈdɪnə(r)/,bữa tối,noun
+en,A1,Đồ ăn & Thức uống,lunch,/lʌntʃ/,bữa trưa,noun
+en,A2,Đời sống hàng ngày,weekend,/ˌwiːkˈend/,cuối tuần,noun
+en,A2,Đời sống hàng ngày,birthday,/ˈbɜːθdeɪ/,sinh nhật,noun
+en,A2,Đời sống hàng ngày,present,/ˈpreznt/,món quà,noun
+en,A2,Đời sống hàng ngày,hobby,/ˈhɒbi/,sở thích,noun
+en,A2,Đời sống hàng ngày,sport,/spɔːt/,thể thao,noun
+en,A2,Đời sống hàng ngày,movie,/ˈmuːvi/,bộ phim,noun
+en,A2,Đời sống hàng ngày,concert,/ˈkɒnsət/,buổi hòa nhạc,noun
+en,A2,Đời sống hàng ngày,garden,/ˈɡɑːdn/,khu vườn,noun
+en,B1,Giao tiếp cơ bản,compliment,/ˈkɒmplɪmənt/,lời khen ngợi,noun
+en,B1,Giao tiếp cơ bản,criticize,/ˈkrɪtɪsaɪz/,phê bình, chỉ trích,verb
+en,B1,Giao tiếp cơ bản,encourage,/ɪnˈkʌrɪdʒ/,động viên, khích lệ,verb
+en,B1,Giao tiếp cơ bản,interrupt,/ˌɪntəˈrʌpt/,ngắt lời,verb
+en,B1,Giao tiếp cơ bản,mention,/ˈmenʃn/,đề cập đến,verb
+en,B1,Giao tiếp cơ bản,refuse,/rɪˈfjuːz/,từ chối,verb
+en,B1,Giao tiếp cơ bản,remind,/rɪˈmaɪnd/,nhắc nhở,verb
+en,B1,Giao tiếp cơ bản,warn,/wɔːn/,cảnh báo,verb
+en,B2,Công việc & Học tập,ambitious,/æmˈbɪʃəs/,đầy tham vọng,adjective
+en,B2,Công việc & Học tập,analytical,/ˌænəˈlɪtɪkl/,có tính phân tích,adjective
+en,B2,Công việc & Học tập,competent,/ˈkɒmpɪtənt/,có năng lực,adjective
+en,B2,Công việc & Học tập,dedication,/ˌdedɪˈkeɪʃn/,sự tận tâm, cống hiến,noun
+en,B2,Công việc & Học tập,mentor,/ˈmentɔː(r)/,người cố vấn,noun
+en,B2,Công việc & Học tập,objective,/əbˈdʒektɪv/,mục tiêu, khách quan,noun
+en,B2,Công việc & Học tập,recruit,/rɪˈkruːt/,tuyển dụng,verb
+en,B2,Công việc & Học tập,supervise,/ˈsuːpəvaɪz/,giám sát, quản lý,verb
+en,C1,Đời sống hàng ngày,aesthetic,/iːsˈθetɪk/,thuộc thẩm mỹ,adjective
+en,C1,Đời sống hàng ngày,complacent,/kəmˈpleɪsnt/,tự mãn, chủ quan,adjective
+en,C1,Đời sống hàng ngày,contemplate,/ˈkɒntəmpleɪt/,suy ngẫm, cân nhắc,verb
+en,C1,Đời sống hàng ngày,eccentric,/ɪkˈsentrɪk/,lập dị, khác thường,adjective
+en,C1,Đời sống hàng ngày,frugal,/ˈfruːɡl/,tiết kiệm, giản dị,adjective
+en,C1,Đời sống hàng ngày,impulsive,/ɪmˈpʌlsɪv/,bốc đồng, thiếu suy nghĩ,adjective
+en,C1,Đời sống hàng ngày,introspective,/ˌɪntrəˈspektɪv/,hướng nội, tự nhìn nhận,adjective
+en,C1,Đời sống hàng ngày,nostalgia,/nɒˈstældʒə/,nỗi hoài niệm,noun
+en,C1,Đời sống hàng ngày,perseverance,/ˌpɜːsɪˈvɪərəns/,sự kiên trì bền bỉ,noun
+en,C1,Đời sống hàng ngày,spontaneous,/spɒnˈteɪniəs/,tự phát, ngẫu hứng,adjective
+en,C2,Sức khỏe & Cơ thể,ameliorate,/əˈmiːliəreɪt/,cải thiện, làm giảm bớt,verb
+en,C2,Sức khỏe & Cơ thể,debilitating,/dɪˈbɪlɪteɪtɪŋ/,làm suy nhược nghiêm trọng,adjective
+en,C2,Sức khỏe & Cơ thể,homeostasis,/ˌhəʊmiəʊˈsteɪsɪs/,cân bằng nội môi,noun
+en,C2,Sức khỏe & Cơ thể,lethargy,/ˈleθədʒi/,tình trạng uể oải, thờ ơ,noun
+en,C2,Sức khỏe & Cơ thể,palliative,/ˈpæliətɪv/,chăm sóc giảm nhẹ,adjective
+en,C2,Sức khỏe & Cơ thể,pathogen,/ˈpæθədʒən/,mầm bệnh,noun
+en,C2,Sức khỏe & Cơ thể,prognosis,/prɒɡˈnəʊsɪs/,tiên lượng bệnh,noun
+en,C2,Sức khỏe & Cơ thể,recuperate,/rɪˈkuːpəreɪt/,bình phục sức khỏe,verb
+en,C2,Sức khỏe & Cơ thể,salubrious,/səˈluːbriəs/,có lợi cho sức khỏe, trong lành,adjective
+en,C2,Sức khỏe & Cơ thể,somatic,/səʊˈmætɪk/,thuộc về cơ thể, thể chất,adjective

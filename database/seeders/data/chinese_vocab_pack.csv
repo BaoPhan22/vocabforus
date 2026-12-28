@@ -1,0 +1,593 @@
+language_code,level_code,topic_name,word,phonetic,meaning_vi,part_of_speech
+zh,HSK1,Sức khỏe & Cơ thể,医生,yīshēng,bác sĩ,noun
+zh,HSK1,Sức khỏe & Cơ thể,医院,yīyuàn,bệnh viện,noun
+zh,HSK1,Sức khỏe & Cơ thể,身体,shēntǐ,cơ thể, sức khỏe,noun
+zh,HSK1,Sức khỏe & Cơ thể,头,tóu,cái đầu,noun
+zh,HSK1,Sức khỏe & Cơ thể,眼睛,yǎnjing,đôi mắt,noun
+zh,HSK1,Sức khỏe & Cơ thể,耳朵,ěrduo,tai,noun
+zh,HSK1,Sức khỏe & Cơ thể,鼻子,bízi,mũi,noun
+zh,HSK1,Sức khỏe & Cơ thể,嘴,zuǐ,miệng,noun
+zh,HSK1,Sức khỏe & Cơ thể,手,shǒu,bàn tay,noun
+zh,HSK1,Sức khỏe & Cơ thể,脚,jiǎo,bàn chân,noun
+zh,HSK1,Sức khỏe & Cơ thể,头发,tóufa,tóc,noun
+zh,HSK1,Sức khỏe & Cơ thể,生病,shēngbìng,bị ốm,verb
+zh,HSK1,Sức khỏe & Cơ thể,药,yào,thuốc,noun
+zh,HSK1,Sức khỏe & Cơ thể,疼,téng,đau nhức,adjective
+zh,HSK1,Sức khỏe & Cơ thể,冷,lěng,lạnh,adjective
+zh,HSK1,Thiên nhiên & Môi trường,太阳,tàiyáng,mặt trời,noun
+zh,HSK1,Thiên nhiên & Môi trường,月亮,yuèliang,mặt trăng,noun
+zh,HSK1,Thiên nhiên & Môi trường,星星,xīngxing,ngôi sao,noun
+zh,HSK1,Thiên nhiên & Môi trường,天,tiān,bầu trời, ngày,noun
+zh,HSK1,Thiên nhiên & Môi trường,云,yún,đám mây,noun
+zh,HSK1,Thiên nhiên & Môi trường,雨,yǔ,cơn mưa,noun
+zh,HSK1,Thiên nhiên & Môi trường,雪,xuě,tuyết,noun
+zh,HSK1,Thiên nhiên & Môi trường,风,fēng,gió,noun
+zh,HSK1,Thiên nhiên & Môi trường,树,shù,cái cây,noun
+zh,HSK1,Thiên nhiên & Môi trường,花,huā,bông hoa,noun
+zh,HSK1,Thiên nhiên & Môi trường,草,cǎo,cỏ,noun
+zh,HSK1,Thiên nhiên & Môi trường,山,shān,ngọn núi,noun
+zh,HSK1,Thiên nhiên & Môi trường,河,hé,dòng sông,noun
+zh,HSK1,Thiên nhiên & Môi trường,海,hǎi,biển,noun
+zh,HSK1,Thiên nhiên & Môi trường,猫,māo,con mèo,noun
+zh,HSK1,Thiên nhiên & Môi trường,狗,gǒu,con chó,noun
+zh,HSK1,Thiên nhiên & Môi trường,鸟,niǎo,con chim,noun
+zh,HSK1,Thiên nhiên & Môi trường,鱼,yú,con cá,noun
+zh,HSK1,Công nghệ & Internet,电视,diànshì,tivi,noun
+zh,HSK1,Công nghệ & Internet,电影,diànyǐng,phim điện ảnh,noun
+zh,HSK1,Công nghệ & Internet,电话,diànhuà,điện thoại,noun
+zh,HSK1,Công nghệ & Internet,照片,zhàopiàn,bức ảnh,noun
+zh,HSK1,Công nghệ & Internet,音乐,yīnyuè,âm nhạc,noun
+zh,HSK1,Công nghệ & Internet,上网,shàngwǎng,lên mạng internet,verb
+zh,HSK1,Công nghệ & Internet,发,fā,gửi đi,verb
+zh,HSK1,Công nghệ & Internet,看,kàn,xem, nhìn,verb
+zh,HSK1,Công nghệ & Internet,听,tīng,nghe,verb
+zh,HSK1,Công nghệ & Internet,电,diàn,điện,noun
+zh,HSK1,Đời sống hàng ngày,房间,fángjiān,căn phòng,noun
+zh,HSK1,Đời sống hàng ngày,桌子,zhuōzi,cái bàn,noun
+zh,HSK1,Đời sống hàng ngày,椅子,yǐzi,cái ghế,noun
+zh,HSK1,Đời sống hàng ngày,床,chuáng,cái giường,noun
+zh,HSK1,Đời sống hàng ngày,门,mén,cánh cửa,noun
+zh,HSK1,Đời sống hàng ngày,窗户,chuānghu,cửa sổ,noun
+zh,HSK1,Đời sống hàng ngày,商店,shāngdiàn,cửa hàng,noun
+zh,HSK1,Đời sống hàng ngày,东西,dōngxi,đồ vật, thứ,noun
+zh,HSK1,Đời sống hàng ngày,书包,shūbāo,cặp sách,noun
+zh,HSK1,Đời sống hàng ngày,鞋,xié,đôi giày,noun
+zh,HSK1,Đời sống hàng ngày,帽子,màozi,cái mũ,noun
+zh,HSK1,Đời sống hàng ngày,开,kāi,mở, lái xe,verb
+zh,HSK1,Đời sống hàng ngày,关,guān,đóng, tắt,verb
+zh,HSK1,Đời sống hàng ngày,坐,zuò,ngồi,verb
+zh,HSK1,Đời sống hàng ngày,住,zhù,sống, cư trú,verb
+zh,HSK1,Đời sống hàng ngày,做,zuò,làm,verb
+zh,HSK1,Đời sống hàng ngày,今天,jīntiān,hôm nay,noun
+zh,HSK1,Đời sống hàng ngày,明天,míngtiān,ngày mai,noun
+zh,HSK1,Đời sống hàng ngày,昨天,zuótiān,hôm qua,noun
+zh,HSK1,Đời sống hàng ngày,现在,xiànzài,bây giờ,noun
+zh,HSK1,Đời sống hàng ngày,上午,shàngwǔ,buổi sáng,noun
+zh,HSK1,Đời sống hàng ngày,中午,zhōngwǔ,buổi trưa,noun
+zh,HSK1,Đời sống hàng ngày,下午,xiàwǔ,buổi chiều,noun
+zh,HSK1,Đời sống hàng ngày,晚上,wǎnshang,buổi tối,noun
+zh,HSK1,Giao tiếp cơ bản,是,shì,là, đúng,verb
+zh,HSK1,Giao tiếp cơ bản,不是,búshì,không phải,verb
+zh,HSK1,Giao tiếp cơ bản,认识,rènshi,quen biết,verb
+zh,HSK1,Giao tiếp cơ bản,知道,zhīdào,biết,verb
+zh,HSK1,Giao tiếp cơ bản,喜欢,xǐhuan,thích,verb
+zh,HSK1,Giao tiếp cơ bản,想,xiǎng,muốn, nghĩ, nhớ,verb
+zh,HSK1,Giao tiếp cơ bản,说,shuō,nói,verb
+zh,HSK1,Giao tiếp cơ bản,问,wèn,hỏi,verb
+zh,HSK1,Giao tiếp cơ bản,叫,jiào,tên là, gọi,verb
+zh,HSK1,Giao tiếp cơ bản,同学,tóngxué,bạn học,noun
+zh,HSK1,Đồ ăn & Thức uống,面包,miànbāo,bánh mì,noun
+zh,HSK1,Đồ ăn & Thức uống,肉,ròu,thịt,noun
+zh,HSK1,Đồ ăn & Thức uống,鸡肉,jīròu,thịt gà,noun
+zh,HSK1,Đồ ăn & Thức uống,香蕉,xiāngjiāo,quả chuối,noun
+zh,HSK1,Đồ ăn & Thức uống,早饭,zǎofàn,bữa sáng,noun
+zh,HSK1,Đồ ăn & Thức uống,午饭,wǔfàn,bữa trưa,noun
+zh,HSK1,Đồ ăn & Thức uống,晚饭,wǎnfàn,bữa tối,noun
+zh,HSK1,Đồ ăn & Thức uống,饿,è,đói bụng,adjective
+zh,HSK2,Sức khỏe & Cơ thể,感冒,gǎnmào,bị cảm cúm,verb
+zh,HSK2,Sức khỏe & Cơ thể,发烧,fāshāo,bị sốt,verb
+zh,HSK2,Sức khỏe & Cơ thể,咳嗽,késou,ho,verb
+zh,HSK2,Sức khỏe & Cơ thể,头疼,tóuténg,đau đầu,verb
+zh,HSK2,Sức khỏe & Cơ thể,肚子,dùzi,bụng,noun
+zh,HSK2,Sức khỏe & Cơ thể,牙,yá,răng,noun
+zh,HSK2,Sức khỏe & Cơ thể,脸,liǎn,khuôn mặt,noun
+zh,HSK2,Sức khỏe & Cơ thể,心,xīn,trái tim, lòng,noun
+zh,HSK2,Sức khỏe & Cơ thể,血,xuè,máu,noun
+zh,HSK2,Sức khỏe & Cơ thể,护士,hùshi,y tá,noun
+zh,HSK2,Sức khỏe & Cơ thể,病人,bìngrén,bệnh nhân,noun
+zh,HSK2,Sức khỏe & Cơ thể,药店,yàodiàn,hiệu thuốc,noun
+zh,HSK2,Sức khỏe & Cơ thể,瘦,shòu,gầy,adjective
+zh,HSK2,Sức khỏe & Cơ thể,胖,pàng,béo, mập,adjective
+zh,HSK2,Sức khỏe & Cơ thể,累,lèi,mệt mỏi,adjective
+zh,HSK2,Sức khỏe & Cơ thể,困,kùn,buồn ngủ,adjective
+zh,HSK2,Sức khỏe & Cơ thể,跑步,pǎobù,chạy bộ,verb
+zh,HSK2,Sức khỏe & Cơ thể,游泳,yóuyǒng,bơi lội,verb
+zh,HSK2,Sức khỏe & Cơ thể,锻炼,duànliàn,rèn luyện thân thể,verb
+zh,HSK2,Sức khỏe & Cơ thể,检查,jiǎnchá,kiểm tra sức khỏe,verb
+zh,HSK2,Công nghệ & Internet,网络,wǎngluò,mạng internet,noun
+zh,HSK2,Công nghệ & Internet,网站,wǎngzhàn,trang web,noun
+zh,HSK2,Công nghệ & Internet,电子邮件,diànzǐ yóujiàn,thư điện tử (email),noun
+zh,HSK2,Công nghệ & Internet,密码,mìmǎ,mật khẩu,noun
+zh,HSK2,Công nghệ & Internet,短信,duǎnxìn,tin nhắn SMS,noun
+zh,HSK2,Công nghệ & Internet,照相机,zhàoxiàngjī,máy ảnh,noun
+zh,HSK2,Công nghệ & Internet,耳机,ěrjī,tai nghe,noun
+zh,HSK2,Công nghệ & Internet,屏幕,píngmù,màn hình,noun
+zh,HSK2,Công nghệ & Internet,键盘,jiànpán,bàn phím,noun
+zh,HSK2,Công nghệ & Internet,鼠标,shǔbiāo,chuột máy tính,noun
+zh,HSK2,Công nghệ & Internet,电池,diànchí,pin,noun
+zh,HSK2,Công nghệ & Internet,充电,chōngdiàn,sạc pin,verb
+zh,HSK2,Công nghệ & Internet,下载,xiàzài,tải xuống,verb
+zh,HSK2,Công nghệ & Internet,搜索,sōusuǒ,tìm kiếm,verb
+zh,HSK2,Công nghệ & Internet,文件,wénjiàn,tệp tin, tài liệu,noun
+zh,HSK2,Thiên nhiên & Môi trường,春天,chūntiān,mùa xuân,noun
+zh,HSK2,Thiên nhiên & Môi trường,夏天,xiàtiān,mùa hè,noun
+zh,HSK2,Thiên nhiên & Môi trường,秋天,qiūtiān,mùa thu,noun
+zh,HSK2,Thiên nhiên & Môi trường,冬天,dōngtiān,mùa đông,noun
+zh,HSK2,Thiên nhiên & Môi trường,季节,jìjié,mùa trong năm,noun
+zh,HSK2,Thiên nhiên & Môi trường,晴天,qíngtiān,trời nắng,noun
+zh,HSK2,Thiên nhiên & Môi trường,阴天,yīntiān,trời nhiều mây,noun
+zh,HSK2,Thiên nhiên & Môi trường,刮风,guāfēng,gió thổi,verb
+zh,HSK2,Thiên nhiên & Môi trường,下雪,xiàxuě,tuyết rơi,verb
+zh,HSK2,Thiên nhiên & Môi trường,湖,hú,cái hồ,noun
+zh,HSK2,Thiên nhiên & Môi trường,森林,sēnlín,khu rừng,noun
+zh,HSK2,Thiên nhiên & Môi trường,动物,dòngwù,động vật,noun
+zh,HSK2,Thiên nhiên & Môi trường,公园,gōngyuán,công viên,noun
+zh,HSK2,Thiên nhiên & Môi trường,地球,dìqiú,Trái Đất,noun
+zh,HSK2,Thiên nhiên & Môi trường,空气,kōngqì,không khí,noun
+zh,HSK2,Kinh tế & Xã hội,银行,yínháng,ngân hàng,noun
+zh,HSK2,Kinh tế & Xã hội,现金,xiànjīn,tiền mặt,noun
+zh,HSK2,Kinh tế & Xã hội,信用卡,xìnyòngkǎ,thẻ tín dụng,noun
+zh,HSK2,Kinh tế & Xã hội,价格,jiàgé,giá cả,noun
+zh,HSK2,Kinh tế & Xã hội,打折,dǎzhé,giảm giá,verb
+zh,HSK2,Kinh tế & Xã hội,顾客,gùkè,khách hàng,noun
+zh,HSK2,Kinh tế & Xã hội,发票,fāpiào,hóa đơn,noun
+zh,HSK2,Kinh tế & Xã hội,钱包,qiánbāo,ví tiền,noun
+zh,HSK2,Kinh tế & Xã hội,付钱,fùqián,trả tiền,verb
+zh,HSK2,Kinh tế & Xã hội,贵,guì,đắt đỏ,adjective
+zh,HSK2,Kinh tế & Xã hội,卖,mài,bán,verb
+zh,HSK2,Kinh tế & Xã hội,警察,jǐngchá,cảnh sát,noun
+zh,HSK2,Kinh tế & Xã hội,社会,shèhuì,xã hội,noun
+zh,HSK2,Kinh tế & Xã hội,国家,guójiā,quốc gia, đất nước,noun
+zh,HSK2,Kinh tế & Xã hội,新闻,xīnwén,tin tức,noun
+zh,HSK2,Đồ ăn & Thức uống,汤,tāng,canh, súp,noun
+zh,HSK2,Đồ ăn & Thức uống,饺子,jiǎozi,bánh chẻo, sủi cảo,noun
+zh,HSK2,Đồ ăn & Thức uống,包子,bāozi,bánh bao,noun
+zh,HSK2,Đồ ăn & Thức uống,牛肉,niúròu,thịt bò,noun
+zh,HSK2,Đồ ăn & Thức uống,猪肉,zhūròu,thịt lợn,noun
+zh,HSK2,Đồ ăn & Thức uống,羊肉,yángròu,thịt cừu,noun
+zh,HSK2,Đồ ăn & Thức uống,蔬菜,shūcài,rau xanh,noun
+zh,HSK2,Đồ ăn & Thức uống,果汁,guǒzhī,nước ép trái cây,noun
+zh,HSK2,Đồ ăn & Thức uống,蛋糕,dàngāo,bánh kem, bánh ngọt,noun
+zh,HSK2,Đồ ăn & Thức uống,糖,táng,đường, kẹo,noun
+zh,HSK2,Đồ ăn & Thức uống,盐,yán,muối,noun
+zh,HSK2,Đồ ăn & Thức uống,辣,là,cay,adjective
+zh,HSK2,Đồ ăn & Thức uống,酸,suān,chua,adjective
+zh,HSK2,Đồ ăn & Thức uống,咸,xián,mặn,adjective
+zh,HSK2,Đồ ăn & Thức uống,饱,bǎo,no bụng,adjective
+zh,HSK2,Công việc & Học tập,教室,jiàoshì,phòng học,noun
+zh,HSK2,Công việc & Học tập,图书馆,túshūguǎn,thư viện,noun
+zh,HSK2,Công việc & Học tập,作业,zuòyè,bài tập về nhà,noun
+zh,HSK2,Công việc & Học tập,成绩,chéngjì,thành tích, điểm số,noun
+zh,HSK2,Công việc & Học tập,字典,zìdiǎn,từ điển,noun
+zh,HSK2,Công việc & Học tập,笔,bǐ,cây bút,noun
+zh,HSK2,Công việc & Học tập,纸,zhǐ,giấy,noun
+zh,HSK2,Công việc & Học tập,课,kè,tiết học, bài học,noun
+zh,HSK2,Công việc & Học tập,回答,huídá,trả lời,verb
+zh,HSK2,Công việc & Học tập,懂,dǒng,hiểu,verb
+zh,HSK2,Du lịch & Giao thông,宾馆,bīnguǎn,khách sạn,noun
+zh,HSK2,Du lịch & Giao thông,火车,huǒchē,tàu hỏa,noun
+zh,HSK2,Du lịch & Giao thông,自行车,zìxíngchē,xe đạp,noun
+zh,HSK2,Du lịch & Giao thông,船,chuán,con thuyền, tàu thủy,noun
+zh,HSK2,Du lịch & Giao thông,桥,qiáo,cây cầu,noun
+zh,HSK2,Du lịch & Giao thông,街道,jiēdào,đường phố,noun
+zh,HSK2,Du lịch & Giao thông,走路,zǒulù,đi bộ,verb
+zh,HSK2,Du lịch & Giao thông,到,dào,đến nơi,verb
+zh,HSK2,Du lịch & Giao thông,远,yuǎn,xa,adjective
+zh,HSK2,Du lịch & Giao thông,近,jìn,gần,adjective
+zh,HSK3,Sức khỏe & Cơ thể,症状,zhèngzhuàng,triệu chứng,noun
+zh,HSK3,Sức khỏe & Cơ thể,治疗,zhìliáo,điều trị,verb
+zh,HSK3,Sức khỏe & Cơ thể,手术,shǒushù,ca phẫu thuật,noun
+zh,HSK3,Sức khỏe & Cơ thể,过敏,guòmǐn,dị ứng,verb
+zh,HSK3,Sức khỏe & Cơ thể,打针,dǎzhēn,tiêm thuốc,verb
+zh,HSK3,Sức khỏe & Cơ thể,急诊,jízhěn,cấp cứu,noun
+zh,HSK3,Sức khỏe & Cơ thể,救护车,jiùhùchē,xe cứu thương,noun
+zh,HSK3,Sức khỏe & Cơ thể,肌肉,jīròu,cơ bắp,noun
+zh,HSK3,Sức khỏe & Cơ thể,骨头,gǔtou,xương,noun
+zh,HSK3,Sức khỏe & Cơ thể,大脑,dànǎo,não bộ,noun
+zh,HSK3,Sức khỏe & Cơ thể,肺,fèi,phổi,noun
+zh,HSK3,Sức khỏe & Cơ thể,胃,wèi,dạ dày,noun
+zh,HSK3,Sức khỏe & Cơ thể,皮肤,pífū,làn da,noun
+zh,HSK3,Sức khỏe & Cơ thể,心理,xīnlǐ,tâm lý,noun
+zh,HSK3,Sức khỏe & Cơ thể,紧张,jǐnzhāng,căng thẳng, hồi hộp,adjective
+zh,HSK3,Sức khỏe & Cơ thể,恢复,huīfù,hồi phục,verb
+zh,HSK3,Sức khỏe & Cơ thể,预防,yùfáng,phòng ngừa,verb
+zh,HSK3,Sức khỏe & Cơ thể,受伤,shòushāng,bị thương,verb
+zh,HSK3,Sức khỏe & Cơ thể,营养,yíngyǎng,dinh dưỡng,noun
+zh,HSK3,Sức khỏe & Cơ thể,减肥,jiǎnféi,giảm cân,verb
+zh,HSK3,Công nghệ & Internet,软件,ruǎnjiàn,phần mềm,noun
+zh,HSK3,Công nghệ & Internet,硬件,yìngjiàn,phần cứng,noun
+zh,HSK3,Công nghệ & Internet,应用,yìngyòng,ứng dụng,noun
+zh,HSK3,Công nghệ & Internet,系统,xìtǒng,hệ thống,noun
+zh,HSK3,Công nghệ & Internet,数据,shùjù,dữ liệu,noun
+zh,HSK3,Công nghệ & Internet,信息,xìnxī,thông tin,noun
+zh,HSK3,Công nghệ & Internet,安全,ānquán,an toàn, bảo mật,adjective
+zh,HSK3,Công nghệ & Internet,隐私,yǐnsī,quyền riêng tư,noun
+zh,HSK3,Công nghệ & Internet,更新,gēngxīn,cập nhật,verb
+zh,HSK3,Công nghệ & Internet,安装,ānzhuāng,cài đặt,verb
+zh,HSK3,Công nghệ & Internet,设备,shèbèi,thiết bị,noun
+zh,HSK3,Công nghệ & Internet,无线,wúxiàn,không dây,adjective
+zh,HSK3,Công nghệ & Internet,平台,píngtái,nền tảng,noun
+zh,HSK3,Công nghệ & Internet,账号,zhànghào,tài khoản,noun
+zh,HSK3,Công nghệ & Internet,通知,tōngzhī,thông báo,noun
+zh,HSK3,Công nghệ & Internet,分享,fēnxiǎng,chia sẻ,verb
+zh,HSK3,Công nghệ & Internet,删除,shānchú,xóa bỏ,verb
+zh,HSK3,Công nghệ & Internet,上传,shàngchuán,tải lên,verb
+zh,HSK3,Công nghệ & Internet,信号,xìnhào,tín hiệu,noun
+zh,HSK3,Công nghệ & Internet,科技,kējì,khoa học công nghệ,noun
+zh,HSK3,Thiên nhiên & Môi trường,污染,wūrǎn,ô nhiễm,noun
+zh,HSK3,Thiên nhiên & Môi trường,回收,huíshōu,tái chế, thu hồi,verb
+zh,HSK3,Thiên nhiên & Môi trường,气候,qìhòu,khí hậu,noun
+zh,HSK3,Thiên nhiên & Môi trường,温度,wēndù,nhiệt độ,noun
+zh,HSK3,Thiên nhiên & Môi trường,能源,néngyuán,năng lượng,noun
+zh,HSK3,Thiên nhiên & Môi trường,太阳能,tàiyángnéng,năng lượng mặt trời,noun
+zh,HSK3,Thiên nhiên & Môi trường,洪水,hóngshuǐ,lũ lụt,noun
+zh,HSK3,Thiên nhiên & Môi trường,干旱,gānhàn,hạn hán,noun
+zh,HSK3,Thiên nhiên & Môi trường,地震,dìzhèn,động đất,noun
+zh,HSK3,Thiên nhiên & Môi trường,火山,huǒshān,núi lửa,noun
+zh,HSK3,Thiên nhiên & Môi trường,垃圾,lājī,rác thải,noun
+zh,HSK3,Thiên nhiên & Môi trường,塑料,sùliào,nhựa,noun
+zh,HSK3,Thiên nhiên & Môi trường,自然,zìrán,tự nhiên, thiên nhiên,noun
+zh,HSK3,Thiên nhiên & Môi trường,沙漠,shāmò,sa mạc,noun
+zh,HSK3,Thiên nhiên & Môi trường,岛,dǎo,hòn đảo,noun
+zh,HSK3,Kinh tế & Xã hội,经济,jīngjì,kinh tế,noun
+zh,HSK3,Kinh tế & Xã hội,预算,yùsuàn,ngân sách,noun
+zh,HSK3,Kinh tế & Xã hội,利润,lìrùn,lợi nhuận,noun
+zh,HSK3,Kinh tế & Xã hội,税,shuì,thuế,noun
+zh,HSK3,Kinh tế & Xã hội,贷款,dàikuǎn,khoản vay,noun
+zh,HSK3,Kinh tế & Xã hội,投资,tóuzī,đầu tư,verb
+zh,HSK3,Kinh tế & Xã hội,合同,hétong,hợp đồng,noun
+zh,HSK3,Kinh tế & Xã hội,产品,chǎnpǐn,sản phẩm,noun
+zh,HSK3,Kinh tế & Xã hội,服务,fúwù,dịch vụ,noun
+zh,HSK3,Kinh tế & Xã hội,品牌,pǐnpái,thương hiệu,noun
+zh,HSK3,Kinh tế & Xã hội,广告,guǎnggào,quảng cáo,noun
+zh,HSK3,Kinh tế & Xã hội,政府,zhèngfǔ,chính phủ,noun
+zh,HSK3,Kinh tế & Xã hội,法律,fǎlǜ,pháp luật,noun
+zh,HSK3,Kinh tế & Xã hội,规则,guīzé,quy tắc,noun
+zh,HSK3,Kinh tế & Xã hội,志愿者,zhìyuànzhě,tình nguyện viên,noun
+zh,HSK3,Gia đình,亲戚,qīnqi,họ hàng, người thân,noun
+zh,HSK3,Gia đình,邻居,línjū,hàng xóm,noun
+zh,HSK3,Gia đình,结婚,jiéhūn,kết hôn,verb
+zh,HSK3,Gia đình,离婚,líhūn,ly hôn,verb
+zh,HSK3,Gia đình,爷爷,yéye,ông nội,noun
+zh,HSK3,Gia đình,奶奶,nǎinai,bà nội,noun
+zh,HSK3,Gia đình,叔叔,shūshu,chú,noun
+zh,HSK3,Gia đình,阿姨,āyí,cô, dì,noun
+zh,HSK3,Gia đình,照顾,zhàogù,chăm sóc,verb
+zh,HSK3,Gia đình,关系,guānxi,mối quan hệ,noun
+zh,HSK4,Sức khỏe & Cơ thể,诊断,zhěnduàn,chẩn đoán,verb
+zh,HSK4,Sức khỏe & Cơ thể,免疫,miǎnyì,miễn dịch,noun
+zh,HSK4,Sức khỏe & Cơ thể,失眠,shīmián,mất ngủ,verb
+zh,HSK4,Sức khỏe & Cơ thể,疲劳,píláo,mệt mỏi, kiệt sức,adjective
+zh,HSK4,Sức khỏe & Cơ thể,传染,chuánrǎn,lây nhiễm,verb
+zh,HSK4,Sức khỏe & Cơ thể,疫苗,yìmiáo,vắc-xin,noun
+zh,HSK4,Sức khỏe & Cơ thể,处方,chǔfāng,đơn thuốc,noun
+zh,HSK4,Sức khỏe & Cơ thể,康复,kāngfù,bình phục, phục hồi,verb
+zh,HSK4,Sức khỏe & Cơ thể,呼吸,hūxī,hít thở,verb
+zh,HSK4,Sức khỏe & Cơ thể,血液,xuèyè,máu, huyết dịch,noun
+zh,HSK4,Công nghệ & Internet,算法,suànfǎ,thuật toán,noun
+zh,HSK4,Công nghệ & Internet,自动化,zìdònghuà,tự động hóa,noun
+zh,HSK4,Công nghệ & Internet,人工智能,réngōng zhìnéng,trí tuệ nhân tạo (AI),noun
+zh,HSK4,Công nghệ & Internet,服务器,fúwùqì,máy chủ,noun
+zh,HSK4,Công nghệ & Internet,数据库,shùjùkù,cơ sở dữ liệu,noun
+zh,HSK4,Công nghệ & Internet,加密,jiāmì,mã hóa,verb
+zh,HSK4,Công nghệ & Internet,界面,jièmiàn,giao diện,noun
+zh,HSK4,Công nghệ & Internet,创新,chuàngxīn,đổi mới sáng tạo,verb
+zh,HSK4,Công nghệ & Internet,优化,yōuhuà,tối ưu hóa,verb
+zh,HSK4,Công nghệ & Internet,备份,bèifèn,sao lưu,verb
+zh,HSK4,Thiên nhiên & Môi trường,生态,shēngtài,sinh thái,noun
+zh,HSK4,Thiên nhiên & Môi trường,排放,páifàng,phát thải, xả thải,verb
+zh,HSK4,Thiên nhiên & Môi trường,可再生,kězàishēng,có thể tái tạo,adjective
+zh,HSK4,Thiên nhiên & Môi trường,灭绝,mièjué,tuyệt chủng,verb
+zh,HSK4,Thiên nhiên & Môi trường,大气,dàqì,khí quyển,noun
+zh,HSK4,Thiên nhiên & Môi trường,资源,zīyuán,tài nguyên,noun
+zh,HSK4,Thiên nhiên & Môi trường,植物,zhíwù,thực vật,noun
+zh,HSK4,Thiên nhiên & Môi trường,森林覆盖,sēnlín fùgài,độ che phủ rừng,noun
+zh,HSK4,Thiên nhiên & Môi trường,灾害,zāihài,thiên tai, tai họa,noun
+zh,HSK4,Thiên nhiên & Môi trường,环保,huánbǎo,bảo vệ môi trường,noun
+zh,HSK4,Kinh tế & Xã hội,收入,shōurù,thu nhập, doanh thu,noun
+zh,HSK4,Kinh tế & Xã hội,消费,xiāofèi,tiêu dùng,verb
+zh,HSK4,Kinh tế & Xã hội,市场,shìchǎng,thị trường,noun
+zh,HSK4,Kinh tế & Xã hội,贸易,màoyì,thương mại,noun
+zh,HSK4,Kinh tế & Xã hội,政策,zhèngcè,chính sách,noun
+zh,HSK4,Kinh tế & Xã hội,福利,fúlì,phúc lợi,noun
+zh,HSK4,Kinh tế & Xã hội,创业,chuàngyè,khởi nghiệp,verb
+zh,HSK4,Kinh tế & Xã hội,管理,guǎnlǐ,quản lý,verb
+zh,HSK4,Kinh tế & Xã hội,合作,hézuò,hợp tác,verb
+zh,HSK4,Kinh tế & Xã hội,发展,fāzhǎn,phát triển,verb
+zh,HSK4,Giao tiếp cơ bản,表达,biǎodá,diễn đạt, biểu đạt,verb
+zh,HSK4,Giao tiếp cơ bản,解释,jiěshì,giải thích,verb
+zh,HSK4,Giao tiếp cơ bản,强调,qiángdiào,nhấn mạnh,verb
+zh,HSK4,Giao tiếp cơ bản,总结,zǒngjié,tổng kết, tóm tắt,verb
+zh,HSK4,Giao tiếp cơ bản,反馈,fǎnkuì,phản hồi,noun
+zh,HSK4,Giao tiếp cơ bản,误会,wùhuì,hiểu lầm,noun
+zh,HSK4,Giao tiếp cơ bản,说服,shuōfú,thuyết phục,verb
+zh,HSK4,Giao tiếp cơ bản,承认,chéngrèn,thừa nhận,verb
+zh,HSK4,Giao tiếp cơ bản,鼓励,gǔlì,động viên, khích lệ,verb
+zh,HSK4,Giao tiếp cơ bản,拒绝,jùjué,từ chối,verb
+zh,HSK4,Gia đình,家庭,jiātíng,gia đình,noun
+zh,HSK4,Gia đình,教育,jiàoyù,giáo dục, nuôi dạy,noun
+zh,HSK4,Gia đình,感情,gǎnqíng,tình cảm,noun
+zh,HSK4,Gia đình,传统,chuántǒng,truyền thống,noun
+zh,HSK4,Gia đình,尊重,zūnzhòng,tôn trọng,verb
+zh,HSK4,Gia đình,支持,zhīchí,ủng hộ, hỗ trợ,verb
+zh,HSK4,Gia đình,陪伴,péibàn,ở bên cạnh, đồng hành,verb
+zh,HSK4,Gia đình,代沟,dàigōu,khoảng cách thế hệ,noun
+zh,HSK4,Đồ ăn & Thức uống,食材,shícái,nguyên liệu nấu ăn,noun
+zh,HSK4,Đồ ăn & Thức uống,食谱,shípǔ,công thức nấu ăn,noun
+zh,HSK4,Đồ ăn & Thức uống,消化,xiāohuà,tiêu hóa,verb
+zh,HSK4,Đồ ăn & Thức uống,胃口,wèikǒu,khẩu vị, sự thèm ăn,noun
+zh,HSK4,Đồ ăn & Thức uống,素食,sùshí,đồ ăn chay,noun
+zh,HSK4,Đồ ăn & Thức uống,特色菜,tèsècài,món đặc sản,noun
+zh,HSK4,Đồ ăn & Thức uống,口味,kǒuwèi,hương vị, khẩu vị,noun
+zh,HSK4,Đồ ăn & Thức uống,有机,yǒujī,hữu cơ,adjective
+zh,HSK5,Công việc & Học tập,分配,fēnpèi,phân bổ, phân chia,verb
+zh,HSK5,Công việc & Học tập,全面,quánmiàn,toàn diện,adjective
+zh,HSK5,Công việc & Học tập,共识,gòngshí,sự đồng thuận,noun
+zh,HSK5,Công việc & Học tập,勤奋,qínfèn,siêng năng, cần cù,adjective
+zh,HSK5,Công việc & Học tập,差异,chāyì,sự khác biệt,noun
+zh,HSK5,Công việc & Học tập,假设,jiǎshè,giả thuyết, giả sử,noun
+zh,HSK5,Công việc & Học tập,激励,jīlì,khích lệ, tạo động lực,verb
+zh,HSK5,Công việc & Học tập,主动,zhǔdòng,chủ động,adjective
+zh,HSK5,Công việc & Học tập,熟练,shúliàn,thành thạo, thuần thục,adjective
+zh,HSK5,Công việc & Học tập,严格,yángé,nghiêm ngặt,adjective
+zh,HSK5,Công việc & Học tập,战略,zhànlüè,chiến lược,noun
+zh,HSK5,Công việc & Học tập,谈判,tánpàn,đàm phán,verb
+zh,HSK5,Công việc & Học tập,实施,shíshī,triển khai, thực thi,verb
+zh,HSK5,Công việc & Học tập,评估,pínggū,đánh giá,verb
+zh,HSK5,Công việc & Học tập,优先,yōuxiān,ưu tiên,verb
+zh,HSK5,Công việc & Học tập,招聘,zhāopìn,tuyển dụng,verb
+zh,HSK5,Công việc & Học tập,监督,jiāndū,giám sát,verb
+zh,HSK5,Công việc & Học tập,资格,zīgé,tư cách, bằng cấp,noun
+zh,HSK5,Công việc & Học tập,奖学金,jiǎngxuéjīn,học bổng,noun
+zh,HSK5,Công việc & Học tập,论文,lùnwén,luận văn,noun
+zh,HSK5,Kinh tế & Xã hội,通货膨胀,tōnghuò péngzhàng,lạm phát,noun
+zh,HSK5,Kinh tế & Xã hội,衰退,shuāituì,suy thoái,verb
+zh,HSK5,Kinh tế & Xã hội,股东,gǔdōng,cổ đông,noun
+zh,HSK5,Kinh tế & Xã hội,垄断,lǒngduàn,độc quyền,verb
+zh,HSK5,Kinh tế & Xã hội,繁荣,fánróng,thịnh vượng, phồn vinh,adjective
+zh,HSK5,Kinh tế & Xã hội,补贴,bǔtiē,trợ cấp,noun
+zh,HSK5,Kinh tế & Xã hội,关税,guānshuì,thuế quan,noun
+zh,HSK5,Kinh tế & Xã hội,透明,tòumíng,minh bạch,adjective
+zh,HSK5,Kinh tế & Xã hội,波动,bōdòng,biến động,verb
+zh,HSK5,Kinh tế & Xã hội,基础设施,jīchǔ shèshī,cơ sở hạ tầng,noun
+zh,HSK5,Kinh tế & Xã hội,财政,cáizhèng,tài chính công, tài khóa,noun
+zh,HSK5,Kinh tế & Xã hội,差距,chājù,khoảng cách chênh lệch,noun
+zh,HSK5,Kinh tế & Xã hội,慈善,císhàn,từ thiện,noun
+zh,HSK5,Kinh tế & Xã hội,商品,shāngpǐn,hàng hóa,noun
+zh,HSK5,Kinh tế & Xã hội,赤字,chìzì,thâm hụt ngân sách,noun
+zh,HSK5,Công nghệ & Internet,突破,tūpò,đột phá,verb
+zh,HSK5,Công nghệ & Internet,兼容,jiānróng,tương thích,verb
+zh,HSK5,Công nghệ & Internet,部署,bùshǔ,triển khai, bố trí,verb
+zh,HSK5,Công nghệ & Internet,延迟,yánchí,độ trễ, trì hoãn,noun
+zh,HSK5,Công nghệ & Internet,过时,guòshí,lỗi thời,adjective
+zh,HSK5,Công nghệ & Internet,模拟,mónǐ,mô phỏng,verb
+zh,HSK5,Công nghệ & Internet,同步,tóngbù,đồng bộ hóa,verb
+zh,HSK5,Công nghệ & Internet,漏洞,lòudòng,lỗ hổng bảo mật,noun
+zh,HSK5,Công nghệ & Internet,架构,jiàgòu,kiến trúc hệ thống,noun
+zh,HSK5,Công nghệ & Internet,带宽,dàikuān,băng thông,noun
+zh,HSK5,Thiên nhiên & Môi trường,消耗,xiāohào,tiêu hao, làm cạn kiệt,verb
+zh,HSK5,Thiên nhiên & Môi trường,现象,xiànxiàng,hiện tượng,noun
+zh,HSK5,Thiên nhiên & Môi trường,可持续,kě chíxù,bền vững,adjective
+zh,HSK5,Thiên nhiên & Môi trường,生物多样性,shēngwù duōyàngxìng,đa dạng sinh học,noun
+zh,HSK5,Thiên nhiên & Môi trường,缓解,huǎnjiě,giảm nhẹ, làm dịu bớt,verb
+zh,HSK5,Thiên nhiên & Môi trường,侵蚀,qīnshí,xói mòn,verb
+zh,HSK5,Thiên nhiên & Môi trường,有限,yǒuxiàn,hữu hạn,adjective
+zh,HSK5,Thiên nhiên & Môi trường,破坏,pòhuài,phá hoại,verb
+zh,HSK5,Thiên nhiên & Môi trường,物种,wùzhǒng,loài sinh vật,noun
+zh,HSK5,Thiên nhiên & Môi trường,冰川,bīngchuān,sông băng,noun
+zh,HSK5,Giao tiếp cơ bản,模糊,móhu,mơ hồ, không rõ ràng,adjective
+zh,HSK5,Giao tiếp cơ bản,简洁,jiǎnjié,ngắn gọn, súc tích,adjective
+zh,HSK5,Giao tiếp cơ bản,流利,liúlì,lưu loát, trôi chảy,adjective
+zh,HSK5,Giao tiếp cơ bản,微妙,wēimiào,tinh tế, vi diệu,adjective
+zh,HSK5,Giao tiếp cơ bản,妥协,tuǒxié,thỏa hiệp,verb
+zh,HSK5,Giao tiếp cơ bản,委婉,wěiwǎn,khéo léo, uyển chuyển,adjective
+zh,HSK5,Giao tiếp cơ bản,连贯,liánguàn,mạch lạc, liên kết,adjective
+zh,HSK5,Giao tiếp cơ bản,暗示,ànshì,ám chỉ, gợi ý ngầm,verb
+zh,HSK5,Giao tiếp cơ bản,坦率,tǎnshuài,thẳng thắn,adjective
+zh,HSK5,Giao tiếp cơ bản,辩论,biànlùn,tranh luận,verb
+zh,HSK5,Đời sống hàng ngày,灵活,línghuó,linh hoạt,adjective
+zh,HSK5,Đời sống hàng ngày,后果,hòuguǒ,hậu quả,noun
+zh,HSK5,Đời sống hàng ngày,角度,jiǎodù,góc độ, góc nhìn,noun
+zh,HSK5,Đời sống hàng ngày,显著,xiǎnzhù,đáng kể, rõ rệt,adjective
+zh,HSK5,Đời sống hàng ngày,维持,wéichí,duy trì,verb
+zh,HSK5,Đời sống hàng ngày,节俭,jiéjiǎn,tiết kiệm, giản dị,adjective
+zh,HSK5,Đời sống hàng ngày,怀念,huáiniàn,hoài niệm, nhớ nhung,verb
+zh,HSK5,Đời sống hàng ngày,冲动,chōngdòng,bốc đồng, kích động,adjective
+zh,HSK5,Đời sống hàng ngày,审美,shěnměi,thẩm mỹ,noun
+zh,HSK5,Đời sống hàng ngày,思考,sīkǎo,suy ngẫm, tư duy,verb
+zh,HSK6,Giao tiếp cơ bản,默许,mòxǔ,ngầm chấp thuận,verb
+zh,HSK6,Giao tiếp cơ bản,晦涩,huìsè,tối nghĩa, khó hiểu,adjective
+zh,HSK6,Giao tiếp cơ bản,传播,chuánbō,truyền bá, lan tỏa,verb
+zh,HSK6,Giao tiếp cơ bản,模棱两可,móléng liǎngkě,mập mờ, nước đôi,phrase
+zh,HSK6,Giao tiếp cơ bản,清晰,qīngxī,rõ ràng, sắc nét,adjective
+zh,HSK6,Giao tiếp cơ bản,宽宏大量,kuānhóng dàliàng,độ lượng, khoan dung,phrase
+zh,HSK6,Giao tiếp cơ bản,敏锐,mǐnruì,sắc sảo, nhạy bén,adjective
+zh,HSK6,Giao tiếp cơ bản,沉默寡言,chénmò guǎyán,ít nói, trầm lặng,phrase
+zh,HSK6,Giao tiếp cơ bản,精炼,jīngliàn,cô đọng, tinh gọn,adjective
+zh,HSK6,Giao tiếp cơ bản,默契,mòqì,ăn ý, ngầm hiểu nhau,noun
+zh,HSK6,Giao tiếp cơ bản,冗长,rǒngcháng,dài dòng, rườm rà,adjective
+zh,HSK6,Giao tiếp cơ bản,修辞,xiūcí,tu từ,noun
+zh,HSK6,Giao tiếp cơ bản,雄辩,xióngbiàn,hùng biện,noun
+zh,HSK6,Giao tiếp cơ bản,含蓄,hánxù,hàm súc, kín đáo,adjective
+zh,HSK6,Giao tiếp cơ bản,果断,guǒduàn,quyết đoán,adjective
+zh,HSK6,Công việc & Học tập,敏捷,mǐnjié,nhanh nhẹn, linh hoạt,adjective
+zh,HSK6,Công việc & Học tập,孜孜不倦,zīzī bújuàn,chuyên cần không mệt mỏi,phrase
+zh,HSK6,Công việc & Học tập,证实,zhèngshí,chứng thực, xác minh,verb
+zh,HSK6,Công việc & Học tập,博学,bóxué,uyên bác, học rộng,adjective
+zh,HSK6,Công việc & Học tập,严谨,yánjǐn,chặt chẽ, cẩn trọng,adjective
+zh,HSK6,Công việc & Học tập,不可阻挡,bùkě zǔdǎng,không thể ngăn cản,phrase
+zh,HSK6,Công việc & Học tập,细致,xìzhì,tỉ mỉ, chu đáo,adjective
+zh,HSK6,Công việc & Học tập,范式,fànshì,mô thức, hệ hình,noun
+zh,HSK6,Công việc & Học tập,务实,wùshí,thực tế, thiết thực,adjective
+zh,HSK6,Công việc & Học tập,远见,yuǎnjiàn,tầm nhìn xa,noun
+zh,HSK6,Công việc & Học tập,典范,diǎnfàn,điển hình, khuôn mẫu,noun
+zh,HSK6,Công việc & Học tập,审查,shěnchá,xem xét kỹ lưỡng, thẩm tra,verb
+zh,HSK6,Công việc & Học tập,执着,zhízhuó,kiên định, bền bỉ,adjective
+zh,HSK6,Công việc & Học tập,协同,xiétóng,phối hợp cộng hưởng,verb
+zh,HSK6,Công việc & Học tập,可行性,kěxíngxìng,tính khả thi,noun
+zh,HSK6,Kinh tế & Xã hội,利他,lìtā,vị tha, vì người khác,adjective
+zh,HSK6,Kinh tế & Xã hội,套利,tàolì,kinh doanh chênh lệch giá,verb
+zh,HSK6,Kinh tế & Xã hội,妥协让步,tuǒxié ràngbù,nhượng bộ,phrase
+zh,HSK6,Kinh tế & Xã hội,集团,jítuán,tập đoàn,noun
+zh,HSK6,Kinh tế & Xã hội,平等,píngděng,bình đẳng,adjective
+zh,HSK6,Kinh tế & Xã hội,霸权,bàquán,quyền bá chủ,noun
+zh,HSK6,Kinh tế & Xã hội,精英制度,jīngyīng zhìdù,chế độ trọng dụng nhân tài,noun
+zh,HSK6,Kinh tế & Xã hội,排斥,páichì,bài trừ, tẩy chay,verb
+zh,HSK6,Kinh tế & Xã hội,互惠,hùhuì,cùng có lợi, tương hỗ,adjective
+zh,HSK6,Kinh tế & Xã hội,主权,zhǔquán,chủ quyền quốc gia,noun
+zh,HSK6,Kinh tế & Xã hội,普及,pǔjí,phổ cập, phổ biến rộng rãi,verb
+zh,HSK6,Kinh tế & Xã hội,官僚,guānliáo,quan liêu,noun
+zh,HSK6,Kinh tế & Xã hội,富裕,fùyù,giàu có, sung túc,adjective
+zh,HSK6,Kinh tế & Xã hội,立法,lìfǎ,lập pháp,verb
+zh,HSK6,Kinh tế & Xã hội,盈余,yíngyú,thặng dư,noun
+zh,HSK6,Đời sống hàng ngày,短暂,duǎnzàn,ngắn ngủi, thoáng qua,adjective
+zh,HSK6,Đời sống hàng ngày,镇定,zhèndìng,bình tĩnh, điềm tĩnh,adjective
+zh,HSK6,Đời sống hàng ngày,深奥,shēn'ào,sâu xa, bí truyền khó hiểu,adjective
+zh,HSK6,Đời sống hàng ngày,合群,héqún,hòa đồng, dễ gần,adjective
+zh,HSK6,Đời sống hàng ngày,征兆,zhēngzhào,điềm báo trước,noun
+zh,HSK6,Đời sống hàng ngày,贪得无厌,tāndé wúyàn,tham lam vô độ,phrase
+zh,HSK6,Đời sống hàng ngày,迷宫,mígōng,mê cung,noun
+zh,HSK6,Đời sống hàng ngày,忧郁,yōuyù,u sầu, trầm uất,adjective
+zh,HSK6,Đời sống hàng ngày,冷漠,lěngmò,lãnh đạm, thờ ơ,adjective
+zh,HSK6,Đời sống hàng ngày,万能药,wànnéngyào,thuốc chữa bách bệnh,noun
+zh,HSK6,Đời sống hàng ngày,巧合,qiǎohé,sự trùng hợp tình cờ,noun
+zh,HSK6,Đời sống hàng ngày,坚韧,jiānrèn,kiên cường, dẻo dai,adjective
+zh,HSK6,Đời sống hàng ngày,瞬间,shùnjiān,khoảnh khắc chớp mắt,noun
+zh,HSK6,Đời sống hàng ngày,沉思,chénsī,trầm tư suy ngẫm,verb
+zh,HSK6,Đời sống hàng ngày,毅力,yìlì,nghị lực, ý chí bền bỉ,noun
+zh,HSK6,Thiên nhiên & Môi trường,荒芜,huāngwú,hoang vu, cằn cỗi,adjective
+zh,HSK6,Thiên nhiên & Môi trường,浩劫,hàojié,đại họa, tai kiếp lớn,noun
+zh,HSK6,Thiên nhiên & Môi trường,枯竭,kūjié,cạn kiệt, khô cạn,verb
+zh,HSK6,Thiên nhiên & Môi trường,原始,yuánshǐ,nguyên sơ, nguyên thủy,adjective
+zh,HSK6,Thiên nhiên & Môi trường,郁郁葱葱,yùyù cōngcōng,xanh tươi rậm rạp,phrase
+zh,HSK6,Thiên nhiên & Môi trường,本土,běntǔ,bản địa, trong nước,noun
+zh,HSK6,Thiên nhiên & Môi trường,栖息地,qīxīdì,môi trường sống tự nhiên,noun
+zh,HSK6,Thiên nhiên & Môi trường,灾难性,zāinànxìng,mang tính thảm khốc,adjective
+zh,HSK6,Thiên nhiên & Môi trường,再生,zàishēng,tái sinh, tái tạo,verb
+zh,HSK6,Thiên nhiên & Môi trường,生态平衡,shēngtài pínghéng,cân bằng sinh thái,noun
+zh,HSK6,Công nghệ & Internet,密码学,mìmǎxué,mật mã học,noun
+zh,HSK6,Công nghệ & Internet,量子,liàngzǐ,lượng tử,noun
+zh,HSK6,Công nghệ & Internet,纳米技术,nàmǐ jìshù,công nghệ nano,noun
+zh,HSK6,Công nghệ & Internet,虚拟化,xūnǐhuà,ảo hóa,noun
+zh,HSK6,Công nghệ & Internet,吞吐量,tūntǔliàng,thông lượng xử lý,noun
+zh,HSK6,Công nghệ & Internet,自主,zìzhǔ,tự chủ, tự hành,adjective
+zh,HSK6,Công nghệ & Internet,颠覆性,diānfùxìng,mang tính đột phá thay đổi cục diện,adjective
+zh,HSK6,Công nghệ & Internet,冗余,rǒngyú,dư thừa, dự phòng,adjective
+zh,HSK6,Công nghệ & Internet,监控,jiānkòng,giám sát, theo dõi,verb
+zh,HSK6,Công nghệ & Internet,可扩展,kě kuòzhǎn,có khả năng mở rộng,adjective
+zh,HSK6,Sức khỏe & Cơ thể,慢性,mànxìng,mãn tính,adjective
+zh,HSK6,Sức khỏe & Cơ thể,新陈代谢,xīnchén dàixiè,trao đổi chất,noun
+zh,HSK6,Sức khỏe & Cơ thể,疗法,liáofǎ,liệu pháp điều trị,noun
+zh,HSK6,Sức khỏe & Cơ thể,病原体,bìngyuántǐ,mầm bệnh,noun
+zh,HSK6,Sức khỏe & Cơ thể,预后,yùhòu,tiên lượng bệnh,noun
+zh,HSK6,Sức khỏe & Cơ thể,认知,rènzhī,nhận thức,noun
+zh,HSK6,Sức khỏe & Cơ thể,恶化,èhuà,xấu đi, chuyển biến nặng,verb
+zh,HSK6,Sức khỏe & Cơ thể,长寿,chángshòu,trường thọ, sống lâu,adjective
+zh,HSK6,Sức khỏe & Cơ thể,活力,huólì,sức sống, sinh lực,noun
+zh,HSK6,Sức khỏe & Cơ thể,久坐,jiǔzuò,ngồi lâu ít vận động,verb
+zh,HSK5,Du lịch & Giao thông,拥堵,yōngdǔ,tắc nghẽn giao thông,verb
+zh,HSK5,Du lịch & Giao thông,探险,tànxiǎn,thám hiểm,verb
+zh,HSK5,Du lịch & Giao thông,国际化,guójìhuà,quốc tế hóa,noun
+zh,HSK5,Du lịch & Giao thông,风景如画,fēngjǐng rúhuà,phong cảnh đẹp như tranh vẽ,phrase
+zh,HSK5,Du lịch & Giao thông,中转,zhōngzhuǎn,quá cảnh, chuyển tiếp,verb
+zh,HSK5,Du lịch & Giao thông,航空,hángkōng,hàng không,noun
+zh,HSK5,Du lịch & Giao thông,航海,hánghǎi,hàng hải, đi biển,noun
+zh,HSK5,Du lịch & Giao thông,行程,xíngchéng,lịch trình chuyến đi,noun
+zh,HSK5,Du lịch & Giao thông,海关,hǎiguān,hải quan,noun
+zh,HSK5,Du lịch & Giao thông,地标,dìbiāo,địa danh nổi tiếng,noun
+zh,HSK5,Gia đình,抚养,fǔyǎng,nuôi dưỡng,verb
+zh,HSK5,Gia đình,遗产,yíchǎn,di sản, tài sản thừa kế,noun
+zh,HSK5,Gia đình,祖先,zǔxiān,tổ tiên,noun
+zh,HSK5,Gia đình,后代,hòudài,hậu duệ, thế hệ sau,noun
+zh,HSK5,Gia đình,血缘,xuèyuán,huyết thống,noun
+zh,HSK5,Gia đình,孝顺,xiàoshùn,hiếu thảo,adjective
+zh,HSK5,Gia đình,和睦,hémù,hòa thuận, êm ấm,adjective
+zh,HSK5,Gia đình,依赖,yīlài,phụ thuộc, ỷ lại,verb
+zh,HSK5,Gia đình,独立,dúlì,độc lập, tự lập,adjective
+zh,HSK5,Gia đình,温馨,wēnxīn,ấm áp, thân mật,adjective
+zh,HSK5,Đồ ăn & Thức uống,烹饪,pēngrèn,nấu nướng, ẩm thực,verb
+zh,HSK5,Đồ ăn & Thức uống,防腐剂,fángfǔjì,chất bảo quản,noun
+zh,HSK5,Đồ ăn & Thức uống,发酵,fājiào,lên men,verb
+zh,HSK5,Đồ ăn & Thức uống,美食,měishí,mỹ vị, món ăn ngon,noun
+zh,HSK5,Đồ ăn & Thức uống,分量,fènliàng,khẩu phần, định lượng,noun
+zh,HSK5,Đồ ăn & Thức uống,营养不良,yíngyǎng bùliáng,suy dinh dưỡng,phrase
+zh,HSK5,Đồ ăn & Thức uống,清淡,qīngdàn,thanh đạm, ít dầu mỡ,adjective
+zh,HSK5,Đồ ăn & Thức uống,油腻,yóunì,nhiều dầu mỡ, ngấy,adjective
+zh,HSK5,Đồ ăn & Thức uống,调味品,tiáowèipǐn,gia vị,noun
+zh,HSK5,Đồ ăn & Thức uống,品尝,pǐncháng,nếm thử, thưởng thức,verb
+zh,HSK3,Du lịch & Giao thông,目的地,mùdìdì,điểm đến,noun
+zh,HSK3,Du lịch & Giao thông,住宿,zhùsù,chỗ ở, lưu trú,noun
+zh,HSK3,Du lịch & Giao thông,货币,huòbì,tiền tệ,noun
+zh,HSK3,Du lịch & Giao thông,探索,tànsuǒ,khám phá,verb
+zh,HSK3,Du lịch & Giao thông,乘客,chéngkè,hành khách,noun
+zh,HSK3,Du lịch & Giao thông,游客,yóukè,khách du lịch,noun
+zh,HSK3,Du lịch & Giao thông,博物馆,bówùguǎn,bảo tàng,noun
+zh,HSK3,Du lịch & Giao thông,城堡,chéngbǎo,lâu đài,noun
+zh,HSK3,Du lịch & Giao thông,假期,jiàqī,kỳ nghỉ,noun
+zh,HSK3,Du lịch & Giao thông,堵车,dǔchē,tắc đường,verb
+zh,HSK4,Công việc & Học tập,简历,jiǎnlì,sơ yếu lý lịch (CV),noun
+zh,HSK4,Công việc & Học tập,面试,miànshì,phỏng vấn,verb
+zh,HSK4,Công việc & Học tập,升职,shēngzhí,thăng chức,verb
+zh,HSK4,Công việc & Học tập,工资,gōngzī,tiền lương,noun
+zh,HSK4,Công việc & Học tập,加班,jiābān,tăng ca, làm thêm giờ,verb
+zh,HSK4,Công việc & Học tập,退休,tuìxiū,nghỉ hưu,verb
+zh,HSK4,Công việc & Học tập,目标,mùbiāo,mục tiêu,noun
+zh,HSK4,Công việc & Học tập,项目,xiàngmù,dự án,noun
+zh,HSK4,Công việc & Học tập,团队,tuánduì,đội nhóm,noun
+zh,HSK4,Công việc & Học tập,能力,nénglì,năng lực, khả năng,noun
+zh,HSK2,Đời sống hàng ngày,周末,zhōumò,cuối tuần,noun
+zh,HSK2,Đời sống hàng ngày,礼物,lǐwù,món quà,noun
+zh,HSK2,Đời sống hàng ngày,爱好,àihào,sở thích,noun
+zh,HSK2,Đời sống hàng ngày,比赛,bǐsài,cuộc thi đấu,noun
+zh,HSK2,Đời sống hàng ngày,花园,huāyuán,khu vườn,noun
+zh,HSK2,Đời sống hàng ngày,干净,gānjìng,sạch sẽ,adjective
+zh,HSK2,Đời sống hàng ngày,借,jiè,mượn, cho mượn,verb
+zh,HSK2,Đời sống hàng ngày,找,zhǎo,tìm kiếm,verb
+zh,HSK2,Đời sống hàng ngày,洗,xǐ,rửa, giặt,verb
+zh,HSK2,Đời sống hàng ngày,做饭,zuòfàn,nấu cơm, nấu ăn,verb
+zh,HSK1,Gia đình,孩子,háizi,đứa trẻ,noun
+zh,HSK1,Gia đình,男孩,nánhái,bé trai,noun
+zh,HSK1,Gia đình,女孩,nǚhái,bé gái,noun
+zh,HSK1,Gia đình,男人,nánrén,người đàn ông,noun
+zh,HSK1,Gia đình,女人,nǚrén,người phụ nữ,noun
+zh,HSK1,Gia đình,老人,lǎorén,người lớn tuổi,noun
+zh,HSK1,Gia đình,家人,jiārén,người nhà, thành viên gia đình,noun
+zh,HSK1,Gia đình,父母,fùmǔ,bố mẹ, phụ huynh,noun
+zh,HSK2,Giao tiếp cơ bản,同意,tóngyì,đồng ý,verb
+zh,HSK2,Giao tiếp cơ bản,答应,dāying,hứa, nhận lời,verb
+zh,HSK2,Giao tiếp cơ bản,建议,jiànyì,đề nghị, gợi ý,noun
+zh,HSK2,Giao tiếp cơ bản,聊天,liáotiān,tán gẫu, trò chuyện,verb
+zh,HSK2,Giao tiếp cơ bản,笑,xiào,cười,verb
+zh,HSK2,Giao tiếp cơ bản,告诉,gàosu,nói cho biết, kể lại,verb
+zh,HSK2,Giao tiếp cơ bản,希望,xīwàng,hy vọng,verb
+zh,HSK2,Giao tiếp cơ bản,感谢,gǎnxiè,cảm tạ, biết ơn,verb
+zh,HSK3,Đời sống hàng ngày,庆祝,qìngzhù,ăn mừng, kỷ niệm,verb
+zh,HSK3,Đời sống hàng ngày,组织,zǔzhī,tổ chức,verb
+zh,HSK3,Đời sống hàng ngày,修理,xiūlǐ,sửa chữa,verb
+zh,HSK3,Đời sống hàng ngày,快递,kuàidì,chuyển phát nhanh, giao hàng,noun
+zh,HSK3,Đời sống hàng ngày,收集,shōují,thu thập, sưu tầm,verb
+zh,HSK3,Đời sống hàng ngày,放松,fàngsōng,thư giãn,verb
+zh,HSK3,Đời sống hàng ngày,搬家,bānjiā,chuyển nhà,verb
+zh,HSK3,Đời sống hàng ngày,打扫,dǎsǎo,dọn dẹp vệ sinh,verb
+zh,HSK3,Đời sống hàng ngày,安排,ānpái,sắp xếp, bố trí,verb
+zh,HSK3,Đời sống hàng ngày,选择,xuǎnzé,lựa chọn,verb
+zh,HSK5,Sức khỏe & Cơ thể,缓解疼痛,huǎnjiě téngtòng,giảm đau,phrase
+zh,HSK5,Sức khỏe & Cơ thể,营养师,yíngyǎngshī,chuyên gia dinh dưỡng,noun
+zh,HSK5,Sức khỏe & Cơ thể,保健,bǎojiàn,chăm sóc bảo vệ sức khỏe,noun
+zh,HSK5,Sức khỏe & Cơ thể,体检,tǐjiǎn,khám sức khỏe tổng quát,noun
+zh,HSK5,Sức khỏe & Cơ thể,急救,jíjiù,sơ cứu, cấp cứu,noun
+zh,HSK5,Sức khỏe & Cơ thể,睡眠,shuìmián,giấc ngủ,noun
+zh,HSK5,Sức khỏe & Cơ thể,情绪,qíngxù,cảm xúc, tâm trạng,noun
+zh,HSK5,Sức khỏe & Cơ thể,焦虑,jiāolǜ,lo âu, lo lắng,adjective
+zh,HSK5,Sức khỏe & Cơ thể,乐观,lèguān,lạc quan,adjective
+zh,HSK5,Sức khỏe & Cơ thể,锻炼身体,duànliàn shēntǐ,rèn luyện sức khỏe,phrase
